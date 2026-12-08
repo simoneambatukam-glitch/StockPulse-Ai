@@ -1,6 +1,1468 @@
 {
-  "lastUpdated": "2026-12-06T22:09:37.962Z",
+  "lastUpdated": "2026-12-08T03:53:03.588Z",
   "days": [
+    {
+      "date": "2026-12-08",
+      "dateLabel": "8 Desember 2026",
+      "fullLabel": "Selasa, 8 Desember 2026",
+      "lastUpdated": "2026-12-08T03:53:03.588Z",
+      "dayOverDayGrowth": 6.2,
+      "peakWindow": "21:00–01:00 WIB",
+      "totalQueriesAnalyzed": 48013,
+      "confidence": 92,
+      "platformInsights": {
+        "adobeStock": {
+          "name": "Adobe Stock",
+          "topSearch": "chinese new year / imlek celebration timelapse",
+          "demandScore": 92,
+          "supplyGap": "High",
+          "insight": "Agensi iklan memborong aset Perayaan Imlek — kebutuhan copy space dan video 4K looping memuncak 60 hari lagi."
+        },
+        "vecteezy": {
+          "name": "Vecteezy",
+          "topSearch": "chinese new year / imlek celebration flat vector",
+          "demandScore": 93,
+          "supplyGap": "High",
+          "insight": "Desainer grafis memburu Perayaan Imlek dalam format flat vector, sticker pack, dan icon set siap pakai."
+        },
+        "dreamstime": {
+          "name": "Dreamstime",
+          "topSearch": "chinese new year / imlek celebration editorial",
+          "demandScore": 93,
+          "supplyGap": "High",
+          "insight": "Media dan blog musiman mencari visual Perayaan Imlek dengan latar bersih untuk artikel dan kampanye."
+        }
+      },
+      "agentLogs": [
+        "Agen 01 — Kurva Lead-Time: 36 event dievaluasi; 6 event masuk jendela H+45–H+95. Skor Gaussian puncak 65 hari — Perayaan Imlek memimpin (99/100), 60 hari lagi.",
+        "Agen 02 — Perilaku Buyer 3 Platform: Adobe 92/100 (agensi komersial), Vecteezy 93/100 (desainer grafis), Dreamstime 93/100 (editorial & blog musiman).",
+        "Agen 03 — Pemetaan Format: 30 ide dipetakan ketat — 8 Video, 8 Foto, 7 Ilustrasi, 7 Vector — tanpa format di luar taksonomi.",
+        "Agen 04 — Kompetisi & Jendela Produksi: 4 Low / 7 Medium / 19 High. Deadline upload ideal 22 Desember 2026 (sebelum puncak buyer).",
+        "Agen 05 — Sintesis Prompt & SEO: 30 prompt produksi + judul komersial + 15 keyword per ide selesai, diurutkan dari volume buyer tertinggi."
+      ],
+      "ideas": [
+        {
+          "id": "v-20261208-03",
+          "title": "Perayaan Imlek — Video Timelapse",
+          "category": "Video",
+          "formatType": "Timelapse",
+          "visualStyle": "Timelapse",
+          "videoMeta": {
+            "aspectRatio": "9:16 Vertikal",
+            "cameraMovement": "Diam / Static",
+            "loopType": "Klip Biasa"
+          },
+          "platforms": {
+            "adobeStock": {
+              "score": 98,
+              "reason": "Agensi iklan memborong video 4K looping untuk kampanye Perayaan Imlek — butuh copy space dan motion sinematik."
+            },
+            "vecteezy": {
+              "score": 98,
+              "reason": "Kreator konten memakai footage Perayaan Imlek untuk template video dan proyek motion cepat."
+            },
+            "dreamstime": {
+              "score": 99,
+              "reason": "Media editorial memakai footage Perayaan Imlek untuk liputan dan konten musiman."
+            }
+          },
+          "demandScore": 99,
+          "growthPercent": 9.5,
+          "competitionLevel": "High",
+          "seasonalWindow": "60 Hari Menuju Puncak Buyer",
+          "daysUntilPeak": 60,
+          "productionPrompt": "Timelapse stock video for Chinese New Year / Imlek Celebration: red lanterns, golden fire goat mascot, hongbao envelopes, plum blossoms and festive Chinese New Year street decorations. static tripod shot camera movement, 9:16 Vertikal aspect ratio, standard clip, 4K ultra HD, smooth professional motion, vibrant commercial colours, high production value, no text, no watermark",
+          "seoTitle": "Timelapse Video for Chinese New Year / Imlek Celebration",
+          "keywords": [
+            "chinese new year",
+            "lunar new year",
+            "imlek",
+            "fire goat",
+            "red lantern",
+            "hongbao",
+            "4k video",
+            "looping video",
+            "cinematic footage",
+            "stock video",
+            "motion background",
+            "timelapse",
+            "best seller",
+            "celebration",
+            "blog"
+          ],
+          "agentLogs": "Agen 01–05: Perayaan Imlek · skor 99 · High · 60 hari menuju puncak buyer."
+        },
+        {
+          "id": "v-20261208-07",
+          "title": "Hari Valentine & Hadiah Romantis — Video Musiman (Natal, Lebaran, Imlek)",
+          "category": "Video",
+          "formatType": "Musiman (Natal, Lebaran, Imlek)",
+          "visualStyle": "Musiman (Natal, Lebaran, Imlek)",
+          "videoMeta": {
+            "aspectRatio": "9:16 Vertikal",
+            "cameraMovement": "Pan",
+            "loopType": "Klip Biasa"
+          },
+          "platforms": {
+            "adobeStock": {
+              "score": 99,
+              "reason": "Agensi iklan memborong video 4K looping untuk kampanye Hari Valentine & Hadiah Romantis — butuh copy space dan motion sinematik."
+            },
+            "vecteezy": {
+              "score": 97,
+              "reason": "Kreator konten memakai footage Hari Valentine & Hadiah Romantis untuk template video dan proyek motion cepat."
+            },
+            "dreamstime": {
+              "score": 98,
+              "reason": "Media editorial memakai footage Hari Valentine & Hadiah Romantis untuk liputan dan konten musiman."
+            }
+          },
+          "demandScore": 99,
+          "growthPercent": 13.5,
+          "competitionLevel": "High",
+          "seasonalWindow": "68 Hari Menuju Puncak Buyer",
+          "daysUntilPeak": 68,
+          "productionPrompt": "Musiman (Natal, Lebaran, Imlek) stock video for Valentine's Day & Romantic Gifting: romantic couple exchanging gifts, red roses, heart-shaped balloons and chocolates in soft warm light. slow panning camera movement, 9:16 Vertikal aspect ratio, standard clip, 4K ultra HD, smooth professional motion, vibrant commercial colours, high production value, no text, no watermark",
+          "seoTitle": "Musiman (Natal, Lebaran, Imlek) Video for Valentine's Day & Romantic Gifting",
+          "keywords": [
+            "valentines day",
+            "romantic gift",
+            "red roses",
+            "couple in love",
+            "heart",
+            "romantic dinner",
+            "4k video",
+            "looping video",
+            "cinematic footage",
+            "stock video",
+            "motion background",
+            "musiman",
+            "natal",
+            "lebaran",
+            "imlek"
+          ],
+          "agentLogs": "Agen 01–05: Hari Valentine & Hadiah Romantis · skor 99 · High · 68 hari menuju puncak buyer."
+        },
+        {
+          "id": "v-20261208-08",
+          "title": "Hari Valentine & Hadiah Romantis — Video Looping Background Abstrak",
+          "category": "Video",
+          "formatType": "Looping Background Abstrak",
+          "visualStyle": "Minimalist",
+          "videoMeta": {
+            "aspectRatio": "9:16 Vertikal",
+            "cameraMovement": "Diam / Static",
+            "loopType": "Looping Mulus"
+          },
+          "platforms": {
+            "adobeStock": {
+              "score": 99,
+              "reason": "Agensi iklan memborong video 4K looping untuk kampanye Hari Valentine & Hadiah Romantis — butuh copy space dan motion sinematik."
+            },
+            "vecteezy": {
+              "score": 98,
+              "reason": "Kreator konten memakai footage Hari Valentine & Hadiah Romantis untuk template video dan proyek motion cepat."
+            },
+            "dreamstime": {
+              "score": 99,
+              "reason": "Media editorial memakai footage Hari Valentine & Hadiah Romantis untuk liputan dan konten musiman."
+            }
+          },
+          "demandScore": 99,
+          "growthPercent": 16.3,
+          "competitionLevel": "High",
+          "seasonalWindow": "68 Hari Menuju Puncak Buyer",
+          "daysUntilPeak": 68,
+          "productionPrompt": "Looping Background Abstrak stock video for Valentine's Day & Romantic Gifting: romantic couple exchanging gifts, red roses, heart-shaped balloons and chocolates in soft warm light. static tripod shot camera movement, 9:16 Vertikal aspect ratio, seamless loop, 4K ultra HD, smooth professional motion, vibrant commercial colours, high production value, no text, no watermark",
+          "seoTitle": "Looping Background Abstrak Video for Valentine's Day & Romantic Gifting",
+          "keywords": [
+            "valentines day",
+            "romantic gift",
+            "red roses",
+            "couple in love",
+            "heart",
+            "romantic dinner",
+            "4k video",
+            "looping video",
+            "cinematic footage",
+            "stock video",
+            "motion background",
+            "looping background abstrak",
+            "minimalist",
+            "commercial use",
+            "blog"
+          ],
+          "agentLogs": "Agen 01–05: Hari Valentine & Hadiah Romantis · skor 99 · High · 68 hari menuju puncak buyer."
+        },
+        {
+          "id": "f-20261208-02",
+          "title": "Hari Valentine & Hadiah Romantis — Foto Aerial Drone View",
+          "category": "Foto",
+          "formatType": "Scene Penuh",
+          "visualStyle": "Aerial Drone View",
+          "platforms": {
+            "adobeStock": {
+              "score": 98,
+              "reason": "Agensi dan brand mencari foto autentik Hari Valentine & Hadiah Romantis untuk materi iklan dan kampanye."
+            },
+            "vecteezy": {
+              "score": 99,
+              "reason": "Desainer grafis memakai foto Hari Valentine & Hadiah Romantis sebagai elemen pendukung layout dan mockup."
+            },
+            "dreamstime": {
+              "score": 97,
+              "reason": "Media dan blog musiman mencari foto Hari Valentine & Hadiah Romantis dengan latar bersih dan subjek jelas."
+            }
+          },
+          "demandScore": 99,
+          "growthPercent": -4.7,
+          "competitionLevel": "High",
+          "seasonalWindow": "68 Hari Menuju Puncak Buyer",
+          "daysUntilPeak": 68,
+          "productionPrompt": "Professional stock photo for Valentine's Day & Romantic Gifting: romantic couple exchanging gifts, red roses, heart-shaped balloons and chocolates in soft warm light. Scene Penuh composition, Aerial Drone View style, shot on 50mm lens, natural lighting, sharp focus, high resolution, commercial photography, no text, no watermark",
+          "seoTitle": "Aerial Drone View Photo for Valentine's Day & Romantic Gifting",
+          "keywords": [
+            "valentines day",
+            "romantic gift",
+            "red roses",
+            "couple in love",
+            "heart",
+            "romantic dinner",
+            "stock photo",
+            "high resolution photo",
+            "authentic photography",
+            "lifestyle",
+            "copy space",
+            "scene penuh",
+            "aerial drone view",
+            "presentation",
+            "trending"
+          ],
+          "agentLogs": "Agen 01–05: Hari Valentine & Hadiah Romantis · skor 99 · High · 68 hari menuju puncak buyer."
+        },
+        {
+          "id": "f-20261208-03",
+          "title": "Perayaan Imlek — Foto Food Editorial",
+          "category": "Foto",
+          "formatType": "Subjek Isolasi (BG polos)",
+          "visualStyle": "Food Editorial",
+          "platforms": {
+            "adobeStock": {
+              "score": 99,
+              "reason": "Agensi dan brand mencari foto autentik Perayaan Imlek untuk materi iklan dan kampanye."
+            },
+            "vecteezy": {
+              "score": 96,
+              "reason": "Desainer grafis memakai foto Perayaan Imlek sebagai elemen pendukung layout dan mockup."
+            },
+            "dreamstime": {
+              "score": 99,
+              "reason": "Media dan blog musiman mencari foto Perayaan Imlek dengan latar bersih dan subjek jelas."
+            }
+          },
+          "demandScore": 99,
+          "growthPercent": -0.9,
+          "competitionLevel": "High",
+          "seasonalWindow": "60 Hari Menuju Puncak Buyer",
+          "daysUntilPeak": 60,
+          "productionPrompt": "Professional stock photo for Chinese New Year / Imlek Celebration: red lanterns, golden fire goat mascot, hongbao envelopes, plum blossoms and festive Chinese New Year street decorations. Subjek Isolasi (BG polos) composition, Food Editorial style, shot on 50mm lens, natural lighting, sharp focus, high resolution, commercial photography, no text, no watermark",
+          "seoTitle": "Food Editorial Photo for Chinese New Year / Imlek Celebration",
+          "keywords": [
+            "chinese new year",
+            "lunar new year",
+            "imlek",
+            "fire goat",
+            "red lantern",
+            "hongbao",
+            "stock photo",
+            "high resolution photo",
+            "authentic photography",
+            "lifestyle",
+            "copy space",
+            "subjek isolasi",
+            "bg polos",
+            "food editorial",
+            "poster"
+          ],
+          "agentLogs": "Agen 01–05: Perayaan Imlek · skor 99 · High · 60 hari menuju puncak buyer."
+        },
+        {
+          "id": "i-20261208-07",
+          "title": "Hari Valentine & Hadiah Romantis — Ilustrasi Floral Botanical Flat",
+          "category": "Ilustrasi",
+          "formatType": "Isolated Background",
+          "visualStyle": "Floral Botanical Flat",
+          "platforms": {
+            "adobeStock": {
+              "score": 99,
+              "reason": "Brand mencari ilustrasi Hari Valentine & Hadiah Romantis yang fleksibel untuk materi kampanye dan media sosial."
+            },
+            "vecteezy": {
+              "score": 99,
+              "reason": "Desainer grafis memborong ilustrasi Hari Valentine & Hadiah Romantis untuk layout, poster, dan media sosial."
+            },
+            "dreamstime": {
+              "score": 99,
+              "reason": "Blog dan media editorial memakai ilustrasi Hari Valentine & Hadiah Romantis untuk artikel musiman."
+            }
+          },
+          "demandScore": 99,
+          "growthPercent": 7.1,
+          "competitionLevel": "High",
+          "seasonalWindow": "68 Hari Menuju Puncak Buyer",
+          "daysUntilPeak": 68,
+          "productionPrompt": "Flat vector illustration for Valentine's Day & Romantic Gifting: romantic couple exchanging gifts, red roses, heart-shaped balloons and chocolates in soft warm light. Isolated Background, Floral Botanical Flat style, clean vector paths, bold outlines, limited matte palette, isolated on transparent background, scalable, no text",
+          "seoTitle": "Floral Botanical Flat Illustration for Valentine's Day & Romantic Gifting",
+          "keywords": [
+            "valentines day",
+            "romantic gift",
+            "red roses",
+            "couple in love",
+            "heart",
+            "romantic dinner",
+            "illustration",
+            "vector illustration",
+            "isolated illustration",
+            "flat design",
+            "graphic design",
+            "isolated background",
+            "floral botanical flat",
+            "advertising",
+            "print design"
+          ],
+          "agentLogs": "Agen 01–05: Hari Valentine & Hadiah Romantis · skor 99 · High · 68 hari menuju puncak buyer."
+        },
+        {
+          "id": "x-20261208-04",
+          "title": "Hari Valentine & Hadiah Romantis — Vektor Sticker Pack",
+          "category": "Vector",
+          "formatType": "Sticker Pack",
+          "visualStyle": "Karikatur Vektor",
+          "platforms": {
+            "adobeStock": {
+              "score": 98,
+              "reason": "Desainer agensi butuh vektor Hari Valentine & Hadiah Romantis yang mudah diedit untuk materi komersial."
+            },
+            "vecteezy": {
+              "score": 99,
+              "reason": "Desainer grafis memborong Sticker Pack Hari Valentine & Hadiah Romantis — format siap pakai untuk layout, branding, dan template."
+            },
+            "dreamstime": {
+              "score": 96,
+              "reason": "Media dan blog memakai vektor Hari Valentine & Hadiah Romantis untuk ilustrasi artikel dan infografis."
+            }
+          },
+          "demandScore": 99,
+          "growthPercent": 14.1,
+          "competitionLevel": "High",
+          "seasonalWindow": "68 Hari Menuju Puncak Buyer",
+          "daysUntilPeak": 68,
+          "productionPrompt": "Clean vector graphic for Valentine's Day & Romantic Gifting: romantic couple exchanging gifts, red roses, heart-shaped balloons and chocolates in soft warm light. Sticker Pack, Karikatur Vektor style, smooth bezier curves, editable vector paths, isolated on transparent background, print-ready, no text",
+          "seoTitle": "Sticker Pack Vector for Valentine's Day & Romantic Gifting",
+          "keywords": [
+            "valentines day",
+            "romantic gift",
+            "red roses",
+            "couple in love",
+            "heart",
+            "romantic dinner",
+            "vector graphic",
+            "flat vector",
+            "scalable vector",
+            "printable",
+            "icon set",
+            "sticker pack",
+            "karikatur vektor",
+            "poster",
+            "print design"
+          ],
+          "agentLogs": "Agen 01–05: Hari Valentine & Hadiah Romantis · skor 99 · High · 68 hari menuju puncak buyer."
+        },
+        {
+          "id": "v-20261208-05",
+          "title": "Hari Valentine & Hadiah Romantis — Video Stop Motion",
+          "category": "Video",
+          "formatType": "Stop Motion",
+          "visualStyle": "Stop Motion",
+          "videoMeta": {
+            "aspectRatio": "16:9 Horizontal",
+            "cameraMovement": "Zoom in",
+            "loopType": "Klip Biasa"
+          },
+          "platforms": {
+            "adobeStock": {
+              "score": 99,
+              "reason": "Agensi iklan memborong video 4K looping untuk kampanye Hari Valentine & Hadiah Romantis — butuh copy space dan motion sinematik."
+            },
+            "vecteezy": {
+              "score": 98,
+              "reason": "Kreator konten memakai footage Hari Valentine & Hadiah Romantis untuk template video dan proyek motion cepat."
+            },
+            "dreamstime": {
+              "score": 97,
+              "reason": "Media editorial memakai footage Hari Valentine & Hadiah Romantis untuk liputan dan konten musiman."
+            }
+          },
+          "demandScore": 98,
+          "growthPercent": 2.9,
+          "competitionLevel": "High",
+          "seasonalWindow": "68 Hari Menuju Puncak Buyer",
+          "daysUntilPeak": 68,
+          "productionPrompt": "Stop Motion stock video for Valentine's Day & Romantic Gifting: romantic couple exchanging gifts, red roses, heart-shaped balloons and chocolates in soft warm light. slow zoom in camera movement, 16:9 Horizontal aspect ratio, standard clip, 4K ultra HD, smooth professional motion, vibrant commercial colours, high production value, no text, no watermark",
+          "seoTitle": "Stop Motion Video for Valentine's Day & Romantic Gifting",
+          "keywords": [
+            "valentines day",
+            "romantic gift",
+            "red roses",
+            "couple in love",
+            "heart",
+            "romantic dinner",
+            "4k video",
+            "looping video",
+            "cinematic footage",
+            "stock video",
+            "motion background",
+            "stop motion",
+            "marketing campaign",
+            "editorial",
+            "print design"
+          ],
+          "agentLogs": "Agen 01–05: Hari Valentine & Hadiah Romantis · skor 98 · High · 68 hari menuju puncak buyer."
+        },
+        {
+          "id": "f-20261208-06",
+          "title": "Hari Valentine & Hadiah Romantis — Foto Product Clean Mockup",
+          "category": "Foto",
+          "formatType": "Subjek Isolasi (BG polos)",
+          "visualStyle": "Product Clean Mockup",
+          "platforms": {
+            "adobeStock": {
+              "score": 99,
+              "reason": "Agensi dan brand mencari foto autentik Hari Valentine & Hadiah Romantis untuk materi iklan dan kampanye."
+            },
+            "vecteezy": {
+              "score": 99,
+              "reason": "Desainer grafis memakai foto Hari Valentine & Hadiah Romantis sebagai elemen pendukung layout dan mockup."
+            },
+            "dreamstime": {
+              "score": 99,
+              "reason": "Media dan blog musiman mencari foto Hari Valentine & Hadiah Romantis dengan latar bersih dan subjek jelas."
+            }
+          },
+          "demandScore": 98,
+          "growthPercent": -5,
+          "competitionLevel": "High",
+          "seasonalWindow": "68 Hari Menuju Puncak Buyer",
+          "daysUntilPeak": 68,
+          "productionPrompt": "Professional stock photo for Valentine's Day & Romantic Gifting: romantic couple exchanging gifts, red roses, heart-shaped balloons and chocolates in soft warm light. Subjek Isolasi (BG polos) composition, Product Clean Mockup style, shot on 50mm lens, natural lighting, sharp focus, high resolution, commercial photography, no text, no watermark",
+          "seoTitle": "Product Clean Mockup Photo for Valentine's Day & Romantic Gifting",
+          "keywords": [
+            "valentines day",
+            "romantic gift",
+            "red roses",
+            "couple in love",
+            "heart",
+            "romantic dinner",
+            "stock photo",
+            "high resolution photo",
+            "authentic photography",
+            "lifestyle",
+            "copy space",
+            "subjek isolasi",
+            "bg polos",
+            "product clean mockup",
+            "advertising"
+          ],
+          "agentLogs": "Agen 01–05: Hari Valentine & Hadiah Romantis · skor 98 · High · 68 hari menuju puncak buyer."
+        },
+        {
+          "id": "i-20261208-01",
+          "title": "Hari Valentine & Hadiah Romantis — Ilustrasi Modern Flat 2.0 (Soft Gradient)",
+          "category": "Ilustrasi",
+          "formatType": "Ilustrasi Full Layar",
+          "visualStyle": "Modern Flat 2.0 (Soft Gradient)",
+          "platforms": {
+            "adobeStock": {
+              "score": 99,
+              "reason": "Brand mencari ilustrasi Hari Valentine & Hadiah Romantis yang fleksibel untuk materi kampanye dan media sosial."
+            },
+            "vecteezy": {
+              "score": 99,
+              "reason": "Desainer grafis memborong ilustrasi Hari Valentine & Hadiah Romantis untuk layout, poster, dan media sosial."
+            },
+            "dreamstime": {
+              "score": 99,
+              "reason": "Blog dan media editorial memakai ilustrasi Hari Valentine & Hadiah Romantis untuk artikel musiman."
+            }
+          },
+          "demandScore": 98,
+          "growthPercent": 10.5,
+          "competitionLevel": "High",
+          "seasonalWindow": "68 Hari Menuju Puncak Buyer",
+          "daysUntilPeak": 68,
+          "productionPrompt": "Flat vector illustration for Valentine's Day & Romantic Gifting: romantic couple exchanging gifts, red roses, heart-shaped balloons and chocolates in soft warm light. Ilustrasi Full Layar, Modern Flat 2.0 (Soft Gradient) style, clean vector paths, bold outlines, limited matte palette, isolated on transparent background, scalable, no text",
+          "seoTitle": "Modern Flat 2.0 (Soft Gradient) Illustration for Valentine's Day & Romantic Gifting",
+          "keywords": [
+            "valentines day",
+            "romantic gift",
+            "red roses",
+            "couple in love",
+            "heart",
+            "romantic dinner",
+            "illustration",
+            "vector illustration",
+            "isolated illustration",
+            "flat design",
+            "graphic design",
+            "ilustrasi full layar",
+            "modern flat 2.0",
+            "soft gradient",
+            "seasonal"
+          ],
+          "agentLogs": "Agen 01–05: Hari Valentine & Hadiah Romantis · skor 98 · High · 68 hari menuju puncak buyer."
+        },
+        {
+          "id": "i-20261208-03",
+          "title": "Perayaan Imlek — Ilustrasi Batik Motif Nusantara",
+          "category": "Ilustrasi",
+          "formatType": "Ilustrasi Full Layar",
+          "visualStyle": "Batik Motif Nusantara",
+          "platforms": {
+            "adobeStock": {
+              "score": 96,
+              "reason": "Brand mencari ilustrasi Perayaan Imlek yang fleksibel untuk materi kampanye dan media sosial."
+            },
+            "vecteezy": {
+              "score": 97,
+              "reason": "Desainer grafis memborong ilustrasi Perayaan Imlek untuk layout, poster, dan media sosial."
+            },
+            "dreamstime": {
+              "score": 98,
+              "reason": "Blog dan media editorial memakai ilustrasi Perayaan Imlek untuk artikel musiman."
+            }
+          },
+          "demandScore": 97,
+          "growthPercent": 9.4,
+          "competitionLevel": "High",
+          "seasonalWindow": "60 Hari Menuju Puncak Buyer",
+          "daysUntilPeak": 60,
+          "productionPrompt": "Flat vector illustration for Chinese New Year / Imlek Celebration: red lanterns, golden fire goat mascot, hongbao envelopes, plum blossoms and festive Chinese New Year street decorations. Ilustrasi Full Layar, Batik Motif Nusantara style, clean vector paths, bold outlines, limited matte palette, isolated on transparent background, scalable, no text",
+          "seoTitle": "Batik Motif Nusantara Illustration for Chinese New Year / Imlek Celebration",
+          "keywords": [
+            "chinese new year",
+            "lunar new year",
+            "imlek",
+            "fire goat",
+            "red lantern",
+            "hongbao",
+            "illustration",
+            "vector illustration",
+            "isolated illustration",
+            "flat design",
+            "graphic design",
+            "ilustrasi full layar",
+            "batik motif nusantara",
+            "design element",
+            "festive"
+          ],
+          "agentLogs": "Agen 01–05: Perayaan Imlek · skor 97 · High · 60 hari menuju puncak buyer."
+        },
+        {
+          "id": "i-20261208-04",
+          "title": "Hari Valentine & Hadiah Romantis — Ilustrasi Hand-drawn Doodle",
+          "category": "Ilustrasi",
+          "formatType": "Isolated Background",
+          "visualStyle": "Hand-drawn Doodle",
+          "platforms": {
+            "adobeStock": {
+              "score": 96,
+              "reason": "Brand mencari ilustrasi Hari Valentine & Hadiah Romantis yang fleksibel untuk materi kampanye dan media sosial."
+            },
+            "vecteezy": {
+              "score": 97,
+              "reason": "Desainer grafis memborong ilustrasi Hari Valentine & Hadiah Romantis untuk layout, poster, dan media sosial."
+            },
+            "dreamstime": {
+              "score": 95,
+              "reason": "Blog dan media editorial memakai ilustrasi Hari Valentine & Hadiah Romantis untuk artikel musiman."
+            }
+          },
+          "demandScore": 97,
+          "growthPercent": -5.1,
+          "competitionLevel": "High",
+          "seasonalWindow": "68 Hari Menuju Puncak Buyer",
+          "daysUntilPeak": 68,
+          "productionPrompt": "Flat vector illustration for Valentine's Day & Romantic Gifting: romantic couple exchanging gifts, red roses, heart-shaped balloons and chocolates in soft warm light. Isolated Background, Hand-drawn Doodle style, clean vector paths, bold outlines, limited matte palette, isolated on transparent background, scalable, no text",
+          "seoTitle": "Hand-drawn Doodle Illustration for Valentine's Day & Romantic Gifting",
+          "keywords": [
+            "valentines day",
+            "romantic gift",
+            "red roses",
+            "couple in love",
+            "heart",
+            "romantic dinner",
+            "illustration",
+            "vector illustration",
+            "isolated illustration",
+            "flat design",
+            "graphic design",
+            "isolated background",
+            "hand-drawn doodle",
+            "banner",
+            "background"
+          ],
+          "agentLogs": "Agen 01–05: Hari Valentine & Hadiah Romantis · skor 97 · High · 68 hari menuju puncak buyer."
+        },
+        {
+          "id": "x-20261208-02",
+          "title": "FinTech & Perbankan Digital Q1 — Vektor Icon Set",
+          "category": "Vector",
+          "formatType": "Icon Set",
+          "visualStyle": "Isometrik Data & Cloud",
+          "platforms": {
+            "adobeStock": {
+              "score": 97,
+              "reason": "Desainer agensi butuh vektor FinTech & Perbankan Digital Q1 yang mudah diedit untuk materi komersial."
+            },
+            "vecteezy": {
+              "score": 99,
+              "reason": "Desainer grafis memborong Icon Set FinTech & Perbankan Digital Q1 — format siap pakai untuk layout, branding, dan template."
+            },
+            "dreamstime": {
+              "score": 98,
+              "reason": "Media dan blog memakai vektor FinTech & Perbankan Digital Q1 untuk ilustrasi artikel dan infografis."
+            }
+          },
+          "demandScore": 97,
+          "growthPercent": 17.4,
+          "competitionLevel": "High",
+          "seasonalWindow": "74 Hari Menuju Puncak Buyer",
+          "daysUntilPeak": 74,
+          "productionPrompt": "Clean vector graphic for Q1 FinTech & Digital Banking: person paying with smartphone, digital wallet and contactless payment terminal, modern fintech app interface. Icon Set, Isometrik Data & Cloud style, smooth bezier curves, editable vector paths, isolated on transparent background, print-ready, no text",
+          "seoTitle": "Icon Set Vector for Q1 FinTech & Digital Banking",
+          "keywords": [
+            "fintech",
+            "digital banking",
+            "mobile payment",
+            "digital wallet",
+            "contactless",
+            "online finance",
+            "vector graphic",
+            "flat vector",
+            "scalable vector",
+            "printable",
+            "icon set",
+            "isometrik data & cloud",
+            "advertising",
+            "banner",
+            "premium"
+          ],
+          "agentLogs": "Agen 01–05: FinTech & Perbankan Digital Q1 · skor 97 · High · 74 hari menuju puncak buyer."
+        },
+        {
+          "id": "x-20261208-06",
+          "title": "Perayaan Imlek — Vektor Sticker Pack",
+          "category": "Vector",
+          "formatType": "Sticker Pack",
+          "visualStyle": "Minimalis Tradisional",
+          "platforms": {
+            "adobeStock": {
+              "score": 96,
+              "reason": "Desainer agensi butuh vektor Perayaan Imlek yang mudah diedit untuk materi komersial."
+            },
+            "vecteezy": {
+              "score": 99,
+              "reason": "Desainer grafis memborong Sticker Pack Perayaan Imlek — format siap pakai untuk layout, branding, dan template."
+            },
+            "dreamstime": {
+              "score": 99,
+              "reason": "Media dan blog memakai vektor Perayaan Imlek untuk ilustrasi artikel dan infografis."
+            }
+          },
+          "demandScore": 97,
+          "growthPercent": -7.1,
+          "competitionLevel": "High",
+          "seasonalWindow": "60 Hari Menuju Puncak Buyer",
+          "daysUntilPeak": 60,
+          "productionPrompt": "Clean vector graphic for Chinese New Year / Imlek Celebration: red lanterns, golden fire goat mascot, hongbao envelopes, plum blossoms and festive Chinese New Year street decorations. Sticker Pack, Minimalis Tradisional style, smooth bezier curves, editable vector paths, isolated on transparent background, print-ready, no text",
+          "seoTitle": "Sticker Pack Vector for Chinese New Year / Imlek Celebration",
+          "keywords": [
+            "chinese new year",
+            "lunar new year",
+            "imlek",
+            "fire goat",
+            "red lantern",
+            "hongbao",
+            "vector graphic",
+            "flat vector",
+            "scalable vector",
+            "printable",
+            "icon set",
+            "sticker pack",
+            "minimalis tradisional",
+            "trending",
+            "seasonal"
+          ],
+          "agentLogs": "Agen 01–05: Perayaan Imlek · skor 97 · High · 60 hari menuju puncak buyer."
+        },
+        {
+          "id": "v-20261208-01",
+          "title": "Hari Perempuan & Kepemimpinan Wanita — Video Hyperlapse Kota",
+          "category": "Video",
+          "formatType": "Hyperlapse Kota",
+          "visualStyle": "Hyperlapse Kota",
+          "videoMeta": {
+            "aspectRatio": "16:9 Horizontal",
+            "cameraMovement": "Drone",
+            "loopType": "Klip Biasa"
+          },
+          "platforms": {
+            "adobeStock": {
+              "score": 96,
+              "reason": "Agensi iklan memborong video 4K looping untuk kampanye Hari Perempuan & Kepemimpinan Wanita — butuh copy space dan motion sinematik."
+            },
+            "vecteezy": {
+              "score": 97,
+              "reason": "Kreator konten memakai footage Hari Perempuan & Kepemimpinan Wanita untuk template video dan proyek motion cepat."
+            },
+            "dreamstime": {
+              "score": 91,
+              "reason": "Media editorial memakai footage Hari Perempuan & Kepemimpinan Wanita untuk liputan dan konten musiman."
+            }
+          },
+          "demandScore": 96,
+          "growthPercent": -7.7,
+          "competitionLevel": "High",
+          "seasonalWindow": "90 Hari Menuju Puncak Buyer",
+          "daysUntilPeak": 90,
+          "productionPrompt": "Hyperlapse Kota stock video for International Women's Day & Female Leadership: confident businesswoman leading a meeting, diverse women professionals collaborating in a modern office. aerial drone camera movement, 16:9 Horizontal aspect ratio, standard clip, 4K ultra HD, smooth professional motion, vibrant commercial colours, high production value, no text, no watermark",
+          "seoTitle": "Hyperlapse Kota Video for International Women's Day & Female Leadership",
+          "keywords": [
+            "international womens day",
+            "female leadership",
+            "businesswoman",
+            "women empowerment",
+            "girl power",
+            "diversity",
+            "4k video",
+            "looping video",
+            "cinematic footage",
+            "stock video",
+            "motion background",
+            "hyperlapse kota",
+            "poster",
+            "design element",
+            "template"
+          ],
+          "agentLogs": "Agen 01–05: Hari Perempuan & Kepemimpinan Wanita · skor 96 · High · 90 hari menuju puncak buyer."
+        },
+        {
+          "id": "x-20261208-01",
+          "title": "Hari Valentine & Hadiah Romantis — Vektor Icon Set",
+          "category": "Vector",
+          "formatType": "Icon Set",
+          "visualStyle": "WPAP",
+          "platforms": {
+            "adobeStock": {
+              "score": 93,
+              "reason": "Desainer agensi butuh vektor Hari Valentine & Hadiah Romantis yang mudah diedit untuk materi komersial."
+            },
+            "vecteezy": {
+              "score": 98,
+              "reason": "Desainer grafis memborong Icon Set Hari Valentine & Hadiah Romantis — format siap pakai untuk layout, branding, dan template."
+            },
+            "dreamstime": {
+              "score": 95,
+              "reason": "Media dan blog memakai vektor Hari Valentine & Hadiah Romantis untuk ilustrasi artikel dan infografis."
+            }
+          },
+          "demandScore": 96,
+          "growthPercent": 2.1,
+          "competitionLevel": "High",
+          "seasonalWindow": "68 Hari Menuju Puncak Buyer",
+          "daysUntilPeak": 68,
+          "productionPrompt": "Clean vector graphic for Valentine's Day & Romantic Gifting: romantic couple exchanging gifts, red roses, heart-shaped balloons and chocolates in soft warm light. Icon Set, WPAP style, smooth bezier curves, editable vector paths, isolated on transparent background, print-ready, no text",
+          "seoTitle": "Icon Set Vector for Valentine's Day & Romantic Gifting",
+          "keywords": [
+            "valentines day",
+            "romantic gift",
+            "red roses",
+            "couple in love",
+            "heart",
+            "romantic dinner",
+            "vector graphic",
+            "flat vector",
+            "scalable vector",
+            "printable",
+            "icon set",
+            "wpap",
+            "best seller",
+            "commercial use",
+            "blog"
+          ],
+          "agentLogs": "Agen 01–05: Hari Valentine & Hadiah Romantis · skor 96 · High · 68 hari menuju puncak buyer."
+        },
+        {
+          "id": "x-20261208-05",
+          "title": "Hari Perempuan & Kepemimpinan Wanita — Vektor Icon Set",
+          "category": "Vector",
+          "formatType": "Icon Set",
+          "visualStyle": "Layout Kartu Ucapan",
+          "platforms": {
+            "adobeStock": {
+              "score": 89,
+              "reason": "Desainer agensi butuh vektor Hari Perempuan & Kepemimpinan Wanita yang mudah diedit untuk materi komersial."
+            },
+            "vecteezy": {
+              "score": 96,
+              "reason": "Desainer grafis memborong Icon Set Hari Perempuan & Kepemimpinan Wanita — format siap pakai untuk layout, branding, dan template."
+            },
+            "dreamstime": {
+              "score": 96,
+              "reason": "Media dan blog memakai vektor Hari Perempuan & Kepemimpinan Wanita untuk ilustrasi artikel dan infografis."
+            }
+          },
+          "demandScore": 95,
+          "growthPercent": 15.2,
+          "competitionLevel": "High",
+          "seasonalWindow": "90 Hari Menuju Puncak Buyer",
+          "daysUntilPeak": 90,
+          "productionPrompt": "Clean vector graphic for International Women's Day & Female Leadership: confident businesswoman leading a meeting, diverse women professionals collaborating in a modern office. Icon Set, Layout Kartu Ucapan style, smooth bezier curves, editable vector paths, isolated on transparent background, print-ready, no text",
+          "seoTitle": "Icon Set Vector for International Women's Day & Female Leadership",
+          "keywords": [
+            "international womens day",
+            "female leadership",
+            "businesswoman",
+            "women empowerment",
+            "girl power",
+            "diversity",
+            "vector graphic",
+            "flat vector",
+            "scalable vector",
+            "printable",
+            "icon set",
+            "layout kartu ucapan",
+            "poster",
+            "presentation",
+            "template"
+          ],
+          "agentLogs": "Agen 01–05: Hari Perempuan & Kepemimpinan Wanita · skor 95 · High · 90 hari menuju puncak buyer."
+        },
+        {
+          "id": "v-20261208-02",
+          "title": "Ramadan Kareem & Gaya Hidup Sahur/Buka Puasa — Video Slow Motion Makro",
+          "category": "Video",
+          "formatType": "Slow Motion Makro",
+          "visualStyle": "Slow Motion Makro",
+          "videoMeta": {
+            "aspectRatio": "16:9 Horizontal",
+            "cameraMovement": "Zoom in",
+            "loopType": "Looping Mulus"
+          },
+          "platforms": {
+            "adobeStock": {
+              "score": 99,
+              "reason": "Agensi iklan memborong video 4K looping untuk kampanye Ramadan Kareem & Gaya Hidup Sahur/Buka Puasa — butuh copy space dan motion sinematik."
+            },
+            "vecteezy": {
+              "score": 92,
+              "reason": "Kreator konten memakai footage Ramadan Kareem & Gaya Hidup Sahur/Buka Puasa untuk template video dan proyek motion cepat."
+            },
+            "dreamstime": {
+              "score": 95,
+              "reason": "Media editorial memakai footage Ramadan Kareem & Gaya Hidup Sahur/Buka Puasa untuk liputan dan konten musiman."
+            }
+          },
+          "demandScore": 94,
+          "growthPercent": 0.5,
+          "competitionLevel": "High",
+          "seasonalWindow": "87 Hari Menuju Puncak Buyer",
+          "daysUntilPeak": 87,
+          "productionPrompt": "Slow Motion Makro stock video for Ramadan Kareem & Sahur/Iftar Lifestyle: family breaking fast together at iftar, dates, lanterns and mosque silhouette at dusk, warm Ramadan atmosphere. slow zoom in camera movement, 16:9 Horizontal aspect ratio, seamless loop, 4K ultra HD, smooth professional motion, vibrant commercial colours, high production value, no text, no watermark",
+          "seoTitle": "Slow Motion Makro Video for Ramadan Kareem & Sahur/Iftar Lifestyle",
+          "keywords": [
+            "ramadan",
+            "iftar",
+            "sahur",
+            "ramadan lantern",
+            "muslim family",
+            "islamic",
+            "4k video",
+            "looping video",
+            "cinematic footage",
+            "stock video",
+            "motion background",
+            "slow motion makro",
+            "website",
+            "advertising",
+            "social media"
+          ],
+          "agentLogs": "Agen 01–05: Ramadan Kareem & Gaya Hidup Sahur/Buka Puasa · skor 94 · High · 87 hari menuju puncak buyer."
+        },
+        {
+          "id": "x-20261208-03",
+          "title": "Hari Perempuan & Kepemimpinan Wanita — Vektor Icon Set",
+          "category": "Vector",
+          "formatType": "Icon Set",
+          "visualStyle": "Background Gradient",
+          "platforms": {
+            "adobeStock": {
+              "score": 90,
+              "reason": "Desainer agensi butuh vektor Hari Perempuan & Kepemimpinan Wanita yang mudah diedit untuk materi komersial."
+            },
+            "vecteezy": {
+              "score": 99,
+              "reason": "Desainer grafis memborong Icon Set Hari Perempuan & Kepemimpinan Wanita — format siap pakai untuk layout, branding, dan template."
+            },
+            "dreamstime": {
+              "score": 90,
+              "reason": "Media dan blog memakai vektor Hari Perempuan & Kepemimpinan Wanita untuk ilustrasi artikel dan infografis."
+            }
+          },
+          "demandScore": 94,
+          "growthPercent": -5.8,
+          "competitionLevel": "High",
+          "seasonalWindow": "90 Hari Menuju Puncak Buyer",
+          "daysUntilPeak": 90,
+          "productionPrompt": "Clean vector graphic for International Women's Day & Female Leadership: confident businesswoman leading a meeting, diverse women professionals collaborating in a modern office. Icon Set, Background Gradient style, smooth bezier curves, editable vector paths, isolated on transparent background, print-ready, no text",
+          "seoTitle": "Icon Set Vector for International Women's Day & Female Leadership",
+          "keywords": [
+            "international womens day",
+            "female leadership",
+            "businesswoman",
+            "women empowerment",
+            "girl power",
+            "diversity",
+            "vector graphic",
+            "flat vector",
+            "scalable vector",
+            "printable",
+            "icon set",
+            "background gradient",
+            "editorial",
+            "marketing campaign",
+            "best seller"
+          ],
+          "agentLogs": "Agen 01–05: Hari Perempuan & Kepemimpinan Wanita · skor 94 · High · 90 hari menuju puncak buyer."
+        },
+        {
+          "id": "f-20261208-05",
+          "title": "Privasi Data & Keamanan Siber — Foto Lifestyle Candid",
+          "category": "Foto",
+          "formatType": "Subjek Isolasi (BG polos)",
+          "visualStyle": "Lifestyle Candid",
+          "platforms": {
+            "adobeStock": {
+              "score": 91,
+              "reason": "Agensi dan brand mencari foto autentik Privasi Data & Keamanan Siber untuk materi iklan dan kampanye."
+            },
+            "vecteezy": {
+              "score": 95,
+              "reason": "Desainer grafis memakai foto Privasi Data & Keamanan Siber sebagai elemen pendukung layout dan mockup."
+            },
+            "dreamstime": {
+              "score": 94,
+              "reason": "Media dan blog musiman mencari foto Privasi Data & Keamanan Siber dengan latar bersih dan subjek jelas."
+            }
+          },
+          "demandScore": 93,
+          "growthPercent": 17.5,
+          "competitionLevel": "Medium",
+          "seasonalWindow": "51 Hari Menuju Puncak Buyer",
+          "daysUntilPeak": 51,
+          "productionPrompt": "Professional stock photo for Data Privacy & Cybersecurity: digital padlock, shield and encrypted data streams over a laptop, cyber security concept with blue glow. Subjek Isolasi (BG polos) composition, Lifestyle Candid style, shot on 50mm lens, natural lighting, sharp focus, high resolution, commercial photography, no text, no watermark",
+          "seoTitle": "Lifestyle Candid Photo for Data Privacy & Cybersecurity",
+          "keywords": [
+            "data privacy",
+            "cybersecurity",
+            "digital security",
+            "encryption",
+            "online safety",
+            "password protection",
+            "stock photo",
+            "high resolution photo",
+            "authentic photography",
+            "lifestyle",
+            "copy space",
+            "subjek isolasi",
+            "bg polos",
+            "lifestyle candid",
+            "premium"
+          ],
+          "agentLogs": "Agen 01–05: Privasi Data & Keamanan Siber · skor 93 · Medium · 51 hari menuju puncak buyer."
+        },
+        {
+          "id": "f-20261208-08",
+          "title": "Hari Perempuan & Kepemimpinan Wanita — Foto Golden Hour",
+          "category": "Foto",
+          "formatType": "Subjek Isolasi (BG polos)",
+          "visualStyle": "Golden Hour",
+          "platforms": {
+            "adobeStock": {
+              "score": 97,
+              "reason": "Agensi dan brand mencari foto autentik Hari Perempuan & Kepemimpinan Wanita untuk materi iklan dan kampanye."
+            },
+            "vecteezy": {
+              "score": 95,
+              "reason": "Desainer grafis memakai foto Hari Perempuan & Kepemimpinan Wanita sebagai elemen pendukung layout dan mockup."
+            },
+            "dreamstime": {
+              "score": 97,
+              "reason": "Media dan blog musiman mencari foto Hari Perempuan & Kepemimpinan Wanita dengan latar bersih dan subjek jelas."
+            }
+          },
+          "demandScore": 93,
+          "growthPercent": 7.5,
+          "competitionLevel": "Medium",
+          "seasonalWindow": "90 Hari Menuju Puncak Buyer",
+          "daysUntilPeak": 90,
+          "productionPrompt": "Professional stock photo for International Women's Day & Female Leadership: confident businesswoman leading a meeting, diverse women professionals collaborating in a modern office. Subjek Isolasi (BG polos) composition, Golden Hour style, shot on 50mm lens, natural lighting, sharp focus, high resolution, commercial photography, no text, no watermark",
+          "seoTitle": "Golden Hour Photo for International Women's Day & Female Leadership",
+          "keywords": [
+            "international womens day",
+            "female leadership",
+            "businesswoman",
+            "women empowerment",
+            "girl power",
+            "diversity",
+            "stock photo",
+            "high resolution photo",
+            "authentic photography",
+            "lifestyle",
+            "copy space",
+            "subjek isolasi",
+            "bg polos",
+            "golden hour",
+            "marketing campaign"
+          ],
+          "agentLogs": "Agen 01–05: Hari Perempuan & Kepemimpinan Wanita · skor 93 · Medium · 90 hari menuju puncak buyer."
+        },
+        {
+          "id": "f-20261208-07",
+          "title": "Ramadan Kareem & Gaya Hidup Sahur/Buka Puasa — Foto Moody Low-Key",
+          "category": "Foto",
+          "formatType": "Subjek Isolasi (BG polos)",
+          "visualStyle": "Moody Low-Key",
+          "platforms": {
+            "adobeStock": {
+              "score": 92,
+              "reason": "Agensi dan brand mencari foto autentik Ramadan Kareem & Gaya Hidup Sahur/Buka Puasa untuk materi iklan dan kampanye."
+            },
+            "vecteezy": {
+              "score": 91,
+              "reason": "Desainer grafis memakai foto Ramadan Kareem & Gaya Hidup Sahur/Buka Puasa sebagai elemen pendukung layout dan mockup."
+            },
+            "dreamstime": {
+              "score": 97,
+              "reason": "Media dan blog musiman mencari foto Ramadan Kareem & Gaya Hidup Sahur/Buka Puasa dengan latar bersih dan subjek jelas."
+            }
+          },
+          "demandScore": 92,
+          "growthPercent": 13.8,
+          "competitionLevel": "Medium",
+          "seasonalWindow": "87 Hari Menuju Puncak Buyer",
+          "daysUntilPeak": 87,
+          "productionPrompt": "Professional stock photo for Ramadan Kareem & Sahur/Iftar Lifestyle: family breaking fast together at iftar, dates, lanterns and mosque silhouette at dusk, warm Ramadan atmosphere. Subjek Isolasi (BG polos) composition, Moody Low-Key style, shot on 50mm lens, natural lighting, sharp focus, high resolution, commercial photography, no text, no watermark",
+          "seoTitle": "Moody Low-Key Photo for Ramadan Kareem & Sahur/Iftar Lifestyle",
+          "keywords": [
+            "ramadan",
+            "iftar",
+            "sahur",
+            "ramadan lantern",
+            "muslim family",
+            "islamic",
+            "stock photo",
+            "high resolution photo",
+            "authentic photography",
+            "lifestyle",
+            "copy space",
+            "subjek isolasi",
+            "bg polos",
+            "moody low-key",
+            "blog"
+          ],
+          "agentLogs": "Agen 01–05: Ramadan Kareem & Gaya Hidup Sahur/Buka Puasa · skor 92 · Medium · 87 hari menuju puncak buyer."
+        },
+        {
+          "id": "i-20261208-02",
+          "title": "Hari Perempuan & Kepemimpinan Wanita — Ilustrasi 3D Glassmorphism",
+          "category": "Ilustrasi",
+          "formatType": "Isolated Background",
+          "visualStyle": "3D Glassmorphism",
+          "platforms": {
+            "adobeStock": {
+              "score": 88,
+              "reason": "Brand mencari ilustrasi Hari Perempuan & Kepemimpinan Wanita yang fleksibel untuk materi kampanye dan media sosial."
+            },
+            "vecteezy": {
+              "score": 94,
+              "reason": "Desainer grafis memborong ilustrasi Hari Perempuan & Kepemimpinan Wanita untuk layout, poster, dan media sosial."
+            },
+            "dreamstime": {
+              "score": 98,
+              "reason": "Blog dan media editorial memakai ilustrasi Hari Perempuan & Kepemimpinan Wanita untuk artikel musiman."
+            }
+          },
+          "demandScore": 92,
+          "growthPercent": 11.7,
+          "competitionLevel": "Medium",
+          "seasonalWindow": "90 Hari Menuju Puncak Buyer",
+          "daysUntilPeak": 90,
+          "productionPrompt": "Flat vector illustration for International Women's Day & Female Leadership: confident businesswoman leading a meeting, diverse women professionals collaborating in a modern office. Isolated Background, 3D Glassmorphism style, clean vector paths, bold outlines, limited matte palette, isolated on transparent background, scalable, no text",
+          "seoTitle": "3D Glassmorphism Illustration for International Women's Day & Female Leadership",
+          "keywords": [
+            "international womens day",
+            "female leadership",
+            "businesswoman",
+            "women empowerment",
+            "girl power",
+            "diversity",
+            "illustration",
+            "vector illustration",
+            "isolated illustration",
+            "flat design",
+            "graphic design",
+            "isolated background",
+            "3d glassmorphism",
+            "best seller",
+            "premium"
+          ],
+          "agentLogs": "Agen 01–05: Hari Perempuan & Kepemimpinan Wanita · skor 92 · Medium · 90 hari menuju puncak buyer."
+        },
+        {
+          "id": "i-20261208-05",
+          "title": "Ramadan Kareem & Gaya Hidup Sahur/Buka Puasa — Ilustrasi Hand-drawn Doodle",
+          "category": "Ilustrasi",
+          "formatType": "Ilustrasi Full Layar",
+          "visualStyle": "Hand-drawn Doodle",
+          "platforms": {
+            "adobeStock": {
+              "score": 92,
+              "reason": "Brand mencari ilustrasi Ramadan Kareem & Gaya Hidup Sahur/Buka Puasa yang fleksibel untuk materi kampanye dan media sosial."
+            },
+            "vecteezy": {
+              "score": 90,
+              "reason": "Desainer grafis memborong ilustrasi Ramadan Kareem & Gaya Hidup Sahur/Buka Puasa untuk layout, poster, dan media sosial."
+            },
+            "dreamstime": {
+              "score": 93,
+              "reason": "Blog dan media editorial memakai ilustrasi Ramadan Kareem & Gaya Hidup Sahur/Buka Puasa untuk artikel musiman."
+            }
+          },
+          "demandScore": 92,
+          "growthPercent": 15.2,
+          "competitionLevel": "Medium",
+          "seasonalWindow": "87 Hari Menuju Puncak Buyer",
+          "daysUntilPeak": 87,
+          "productionPrompt": "Flat vector illustration for Ramadan Kareem & Sahur/Iftar Lifestyle: family breaking fast together at iftar, dates, lanterns and mosque silhouette at dusk, warm Ramadan atmosphere. Ilustrasi Full Layar, Hand-drawn Doodle style, clean vector paths, bold outlines, limited matte palette, isolated on transparent background, scalable, no text",
+          "seoTitle": "Hand-drawn Doodle Illustration for Ramadan Kareem & Sahur/Iftar Lifestyle",
+          "keywords": [
+            "ramadan",
+            "iftar",
+            "sahur",
+            "ramadan lantern",
+            "muslim family",
+            "islamic",
+            "illustration",
+            "vector illustration",
+            "isolated illustration",
+            "flat design",
+            "graphic design",
+            "ilustrasi full layar",
+            "hand-drawn doodle",
+            "best seller",
+            "commercial use"
+          ],
+          "agentLogs": "Agen 01–05: Ramadan Kareem & Gaya Hidup Sahur/Buka Puasa · skor 92 · Medium · 87 hari menuju puncak buyer."
+        },
+        {
+          "id": "f-20261208-01",
+          "title": "Hari Perempuan & Kepemimpinan Wanita — Foto Long Exposure",
+          "category": "Foto",
+          "formatType": "Scene Penuh",
+          "visualStyle": "Long Exposure",
+          "platforms": {
+            "adobeStock": {
+              "score": 90,
+              "reason": "Agensi dan brand mencari foto autentik Hari Perempuan & Kepemimpinan Wanita untuk materi iklan dan kampanye."
+            },
+            "vecteezy": {
+              "score": 87,
+              "reason": "Desainer grafis memakai foto Hari Perempuan & Kepemimpinan Wanita sebagai elemen pendukung layout dan mockup."
+            },
+            "dreamstime": {
+              "score": 93,
+              "reason": "Media dan blog musiman mencari foto Hari Perempuan & Kepemimpinan Wanita dengan latar bersih dan subjek jelas."
+            }
+          },
+          "demandScore": 91,
+          "growthPercent": 14,
+          "competitionLevel": "Medium",
+          "seasonalWindow": "90 Hari Menuju Puncak Buyer",
+          "daysUntilPeak": 90,
+          "productionPrompt": "Professional stock photo for International Women's Day & Female Leadership: confident businesswoman leading a meeting, diverse women professionals collaborating in a modern office. Scene Penuh composition, Long Exposure style, shot on 50mm lens, natural lighting, sharp focus, high resolution, commercial photography, no text, no watermark",
+          "seoTitle": "Long Exposure Photo for International Women's Day & Female Leadership",
+          "keywords": [
+            "international womens day",
+            "female leadership",
+            "businesswoman",
+            "women empowerment",
+            "girl power",
+            "diversity",
+            "stock photo",
+            "high resolution photo",
+            "authentic photography",
+            "lifestyle",
+            "copy space",
+            "scene penuh",
+            "long exposure",
+            "festive",
+            "seasonal"
+          ],
+          "agentLogs": "Agen 01–05: Hari Perempuan & Kepemimpinan Wanita · skor 91 · Medium · 90 hari menuju puncak buyer."
+        },
+        {
+          "id": "v-20261208-04",
+          "title": "Hari Perempuan & Kepemimpinan Wanita — Video Slow Motion Makro",
+          "category": "Video",
+          "formatType": "Slow Motion Makro",
+          "visualStyle": "Slow Motion Makro",
+          "videoMeta": {
+            "aspectRatio": "16:9 Horizontal",
+            "cameraMovement": "Zoom in",
+            "loopType": "Klip Biasa"
+          },
+          "platforms": {
+            "adobeStock": {
+              "score": 90,
+              "reason": "Agensi iklan memborong video 4K looping untuk kampanye Hari Perempuan & Kepemimpinan Wanita — butuh copy space dan motion sinematik."
+            },
+            "vecteezy": {
+              "score": 86,
+              "reason": "Kreator konten memakai footage Hari Perempuan & Kepemimpinan Wanita untuk template video dan proyek motion cepat."
+            },
+            "dreamstime": {
+              "score": 85,
+              "reason": "Media editorial memakai footage Hari Perempuan & Kepemimpinan Wanita untuk liputan dan konten musiman."
+            }
+          },
+          "demandScore": 90,
+          "growthPercent": 7.5,
+          "competitionLevel": "Medium",
+          "seasonalWindow": "90 Hari Menuju Puncak Buyer",
+          "daysUntilPeak": 90,
+          "productionPrompt": "Slow Motion Makro stock video for International Women's Day & Female Leadership: confident businesswoman leading a meeting, diverse women professionals collaborating in a modern office. slow zoom in camera movement, 16:9 Horizontal aspect ratio, standard clip, 4K ultra HD, smooth professional motion, vibrant commercial colours, high production value, no text, no watermark",
+          "seoTitle": "Slow Motion Makro Video for International Women's Day & Female Leadership",
+          "keywords": [
+            "international womens day",
+            "female leadership",
+            "businesswoman",
+            "women empowerment",
+            "girl power",
+            "diversity",
+            "4k video",
+            "looping video",
+            "cinematic footage",
+            "stock video",
+            "motion background",
+            "slow motion makro",
+            "template",
+            "best seller",
+            "celebration"
+          ],
+          "agentLogs": "Agen 01–05: Hari Perempuan & Kepemimpinan Wanita · skor 90 · Medium · 90 hari menuju puncak buyer."
+        },
+        {
+          "id": "v-20261208-06",
+          "title": "Kickoff Korporat & Laporan Tahunan — Video Workspace & Produktivitas",
+          "category": "Video",
+          "formatType": "Workspace & Produktivitas",
+          "visualStyle": "Workspace & Produktivitas",
+          "videoMeta": {
+            "aspectRatio": "16:9 Horizontal",
+            "cameraMovement": "Orbit",
+            "loopType": "Klip Biasa"
+          },
+          "platforms": {
+            "adobeStock": {
+              "score": 80,
+              "reason": "Agensi iklan memborong video 4K looping untuk kampanye Kickoff Korporat & Laporan Tahunan — butuh copy space dan motion sinematik."
+            },
+            "vecteezy": {
+              "score": 76,
+              "reason": "Kreator konten memakai footage Kickoff Korporat & Laporan Tahunan untuk template video dan proyek motion cepat."
+            },
+            "dreamstime": {
+              "score": 78,
+              "reason": "Media editorial memakai footage Kickoff Korporat & Laporan Tahunan untuk liputan dan konten musiman."
+            }
+          },
+          "demandScore": 79,
+          "growthPercent": 2.6,
+          "competitionLevel": "Low",
+          "seasonalWindow": "28 Hari Menuju Puncak Buyer",
+          "daysUntilPeak": 28,
+          "productionPrompt": "Workspace & Produktivitas stock video for New Year Corporate Kickoff & Annual Report: modern corporate team celebrating new year goals, annual report documents, charts and confetti in a bright office. smooth orbiting camera movement, 16:9 Horizontal aspect ratio, standard clip, 4K ultra HD, smooth professional motion, vibrant commercial colours, high production value, no text, no watermark",
+          "seoTitle": "Workspace & Produktivitas Video for New Year Corporate Kickoff & Annual Report",
+          "keywords": [
+            "corporate kickoff",
+            "annual report",
+            "new year business",
+            "office team",
+            "business goals",
+            "yearly planning",
+            "4k video",
+            "looping video",
+            "cinematic footage",
+            "stock video",
+            "motion background",
+            "workspace & produktivitas",
+            "presentation",
+            "advertising",
+            "print design"
+          ],
+          "agentLogs": "Agen 01–05: Kickoff Korporat & Laporan Tahunan · skor 79 · Low · 28 hari menuju puncak buyer."
+        },
+        {
+          "id": "i-20261208-06",
+          "title": "Hitung Mundur Tahun Baru & Kembang Api — Ilustrasi Halftone Pop Art",
+          "category": "Ilustrasi",
+          "formatType": "Isolated Background",
+          "visualStyle": "Halftone Pop Art",
+          "platforms": {
+            "adobeStock": {
+              "score": 73,
+              "reason": "Brand mencari ilustrasi Hitung Mundur Tahun Baru & Kembang Api yang fleksibel untuk materi kampanye dan media sosial."
+            },
+            "vecteezy": {
+              "score": 82,
+              "reason": "Desainer grafis memborong ilustrasi Hitung Mundur Tahun Baru & Kembang Api untuk layout, poster, dan media sosial."
+            },
+            "dreamstime": {
+              "score": 81,
+              "reason": "Blog dan media editorial memakai ilustrasi Hitung Mundur Tahun Baru & Kembang Api untuk artikel musiman."
+            }
+          },
+          "demandScore": 77,
+          "growthPercent": 9,
+          "competitionLevel": "Low",
+          "seasonalWindow": "23 Hari Menuju Puncak Buyer",
+          "daysUntilPeak": 23,
+          "productionPrompt": "Flat vector illustration for New Year Countdown & Fireworks Celebration: New Year countdown fireworks over city skyline at midnight, champagne and celebration confetti. Isolated Background, Halftone Pop Art style, clean vector paths, bold outlines, limited matte palette, isolated on transparent background, scalable, no text",
+          "seoTitle": "Halftone Pop Art Illustration for New Year Countdown & Fireworks Celebration",
+          "keywords": [
+            "new year countdown",
+            "fireworks",
+            "new years eve",
+            "celebration",
+            "midnight party",
+            "champagne",
+            "illustration",
+            "vector illustration",
+            "isolated illustration",
+            "flat design",
+            "graphic design",
+            "isolated background",
+            "halftone pop art",
+            "poster",
+            "editorial"
+          ],
+          "agentLogs": "Agen 01–05: Hitung Mundur Tahun Baru & Kembang Api · skor 77 · Low · 23 hari menuju puncak buyer."
+        },
+        {
+          "id": "f-20261208-04",
+          "title": "Hitung Mundur Tahun Baru & Kembang Api — Foto Flat Lay Top-Down",
+          "category": "Foto",
+          "formatType": "Subjek Isolasi (BG polos)",
+          "visualStyle": "Flat Lay Top-Down",
+          "platforms": {
+            "adobeStock": {
+              "score": 70,
+              "reason": "Agensi dan brand mencari foto autentik Hitung Mundur Tahun Baru & Kembang Api untuk materi iklan dan kampanye."
+            },
+            "vecteezy": {
+              "score": 72,
+              "reason": "Desainer grafis memakai foto Hitung Mundur Tahun Baru & Kembang Api sebagai elemen pendukung layout dan mockup."
+            },
+            "dreamstime": {
+              "score": 76,
+              "reason": "Media dan blog musiman mencari foto Hitung Mundur Tahun Baru & Kembang Api dengan latar bersih dan subjek jelas."
+            }
+          },
+          "demandScore": 72,
+          "growthPercent": -6.2,
+          "competitionLevel": "Low",
+          "seasonalWindow": "23 Hari Menuju Puncak Buyer",
+          "daysUntilPeak": 23,
+          "productionPrompt": "Professional stock photo for New Year Countdown & Fireworks Celebration: New Year countdown fireworks over city skyline at midnight, champagne and celebration confetti. Subjek Isolasi (BG polos) composition, Flat Lay Top-Down style, shot on 50mm lens, natural lighting, sharp focus, high resolution, commercial photography, no text, no watermark",
+          "seoTitle": "Flat Lay Top-Down Photo for New Year Countdown & Fireworks Celebration",
+          "keywords": [
+            "new year countdown",
+            "fireworks",
+            "new years eve",
+            "celebration",
+            "midnight party",
+            "champagne",
+            "stock photo",
+            "high resolution photo",
+            "authentic photography",
+            "lifestyle",
+            "copy space",
+            "subjek isolasi",
+            "bg polos",
+            "flat lay top-down",
+            "social media"
+          ],
+          "agentLogs": "Agen 01–05: Hitung Mundur Tahun Baru & Kembang Api · skor 72 · Low · 23 hari menuju puncak buyer."
+        },
+        {
+          "id": "x-20261208-07",
+          "title": "Lebaran & Mudik dan Hampers — Vektor Sticker Pack",
+          "category": "Vector",
+          "formatType": "Sticker Pack",
+          "visualStyle": "Op Art Geometris Abstrak",
+          "platforms": {
+            "adobeStock": {
+              "score": 66,
+              "reason": "Desainer agensi butuh vektor Lebaran & Mudik dan Hampers yang mudah diedit untuk materi komersial."
+            },
+            "vecteezy": {
+              "score": 74,
+              "reason": "Desainer grafis memborong Sticker Pack Lebaran & Mudik dan Hampers — format siap pakai untuk layout, branding, dan template."
+            },
+            "dreamstime": {
+              "score": 68,
+              "reason": "Media dan blog memakai vektor Lebaran & Mudik dan Hampers untuk ilustrasi artikel dan infografis."
+            }
+          },
+          "demandScore": 70,
+          "growthPercent": 10.4,
+          "competitionLevel": "Low",
+          "seasonalWindow": "123 Hari Menuju Puncak Buyer",
+          "daysUntilPeak": 123,
+          "productionPrompt": "Clean vector graphic for Eid al-Fitr / Lebaran Homecoming & Hampers: Indonesian family in festive clothes celebrating Eid, ketupat, gift hampers and homecoming journey. Sticker Pack, Op Art Geometris Abstrak style, smooth bezier curves, editable vector paths, isolated on transparent background, print-ready, no text",
+          "seoTitle": "Sticker Pack Vector for Eid al-Fitr / Lebaran Homecoming & Hampers",
+          "keywords": [
+            "eid al fitr",
+            "lebaran",
+            "mudik",
+            "homecoming",
+            "ketupat",
+            "eid hamper",
+            "vector graphic",
+            "flat vector",
+            "scalable vector",
+            "printable",
+            "icon set",
+            "sticker pack",
+            "op art geometris abstrak",
+            "festive",
+            "best seller"
+          ],
+          "agentLogs": "Agen 01–05: Lebaran & Mudik dan Hampers · skor 70 · Low · 123 hari menuju puncak buyer."
+        }
+      ]
+    },
     {
       "date": "2026-12-07",
       "dateLabel": "7 Desember 2026",
