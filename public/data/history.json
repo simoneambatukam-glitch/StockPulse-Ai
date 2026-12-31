@@ -1,6 +1,1468 @@
 {
-  "lastUpdated": "2026-12-30T23:47:51.912Z",
+  "lastUpdated": "2026-12-31T21:08:06.942Z",
   "days": [
+    {
+      "date": "2027-01-01",
+      "dateLabel": "1 Januari 2027",
+      "fullLabel": "Jumat, 1 Januari 2027",
+      "lastUpdated": "2026-12-31T21:08:06.942Z",
+      "dayOverDayGrowth": 6.3,
+      "peakWindow": "21:00–01:00 WIB",
+      "totalQueriesAnalyzed": 48458,
+      "confidence": 88,
+      "platformInsights": {
+        "adobeStock": {
+          "name": "Adobe Stock",
+          "topSearch": "ramadan kareem & sahur/iftar lifestyle workspace & produktivitas",
+          "demandScore": 82,
+          "supplyGap": "Medium",
+          "insight": "Agensi iklan memborong aset Ramadan Kareem & Gaya Hidup Sahur/Buka Puasa — kebutuhan copy space dan video 4K looping memuncak 63 hari lagi."
+        },
+        "vecteezy": {
+          "name": "Vecteezy",
+          "topSearch": "ramadan kareem & sahur/iftar lifestyle flat vector",
+          "demandScore": 82,
+          "supplyGap": "Medium",
+          "insight": "Desainer grafis memburu Ramadan Kareem & Gaya Hidup Sahur/Buka Puasa dalam format flat vector, sticker pack, dan icon set siap pakai."
+        },
+        "dreamstime": {
+          "name": "Dreamstime",
+          "topSearch": "ramadan kareem & sahur/iftar lifestyle editorial",
+          "demandScore": 82,
+          "supplyGap": "Medium",
+          "insight": "Media dan blog musiman mencari visual Ramadan Kareem & Gaya Hidup Sahur/Buka Puasa dengan latar bersih untuk artikel dan kampanye."
+        }
+      },
+      "agentLogs": [
+        "Agen 01 — Kurva Lead-Time: 36 event dievaluasi; 4 event masuk jendela H+45–H+95. Skor Gaussian puncak 65 hari — Ramadan Kareem & Gaya Hidup Sahur/Buka Puasa memimpin (99/100), 63 hari lagi.",
+        "Agen 02 — Perilaku Buyer 3 Platform: Adobe 82/100 (agensi komersial), Vecteezy 82/100 (desainer grafis), Dreamstime 82/100 (editorial & blog musiman).",
+        "Agen 03 — Pemetaan Format: 30 ide dipetakan ketat — 8 Video, 8 Foto, 7 Ilustrasi, 7 Vector — tanpa format di luar taksonomi.",
+        "Agen 04 — Kompetisi & Jendela Produksi: 17 Low / 5 Medium / 8 High. Deadline upload ideal 15 Januari 2027 (sebelum puncak buyer).",
+        "Agen 05 — Sintesis Prompt & SEO: 30 prompt produksi + judul komersial + 15 keyword per ide selesai, diurutkan dari volume buyer tertinggi."
+      ],
+      "ideas": [
+        {
+          "id": "v-20270101-02",
+          "title": "Hari Perempuan & Kepemimpinan Wanita — Video Workspace & Produktivitas",
+          "category": "Video",
+          "formatType": "Workspace & Produktivitas",
+          "visualStyle": "Workspace & Produktivitas",
+          "videoMeta": {
+            "aspectRatio": "16:9 Horizontal",
+            "cameraMovement": "Diam / Static",
+            "loopType": "Klip Biasa"
+          },
+          "platforms": {
+            "adobeStock": {
+              "score": 99,
+              "reason": "Agensi iklan memborong video 4K looping untuk kampanye Hari Perempuan & Kepemimpinan Wanita — butuh copy space dan motion sinematik."
+            },
+            "vecteezy": {
+              "score": 99,
+              "reason": "Kreator konten memakai footage Hari Perempuan & Kepemimpinan Wanita untuk template video dan proyek motion cepat."
+            },
+            "dreamstime": {
+              "score": 99,
+              "reason": "Media editorial memakai footage Hari Perempuan & Kepemimpinan Wanita untuk liputan dan konten musiman."
+            }
+          },
+          "demandScore": 99,
+          "growthPercent": 7,
+          "competitionLevel": "High",
+          "seasonalWindow": "66 Hari Menuju Puncak Buyer",
+          "daysUntilPeak": 66,
+          "productionPrompt": "Workspace & Produktivitas stock video for International Women's Day & Female Leadership: confident businesswoman leading a meeting, diverse women professionals collaborating in a modern office. static tripod shot camera movement, 16:9 Horizontal aspect ratio, standard clip, 4K ultra HD, smooth professional motion, vibrant commercial colours, high production value, no text, no watermark",
+          "seoTitle": "Workspace & Produktivitas Video for International Women's Day & Female Leadership",
+          "keywords": [
+            "international womens day",
+            "female leadership",
+            "businesswoman",
+            "women empowerment",
+            "girl power",
+            "diversity",
+            "4k video",
+            "looping video",
+            "cinematic footage",
+            "stock video",
+            "motion background",
+            "workspace & produktivitas",
+            "design element",
+            "template",
+            "festive"
+          ],
+          "agentLogs": "Agen 01–05: Hari Perempuan & Kepemimpinan Wanita · skor 99 · High · 66 hari menuju puncak buyer."
+        },
+        {
+          "id": "i-20270101-05",
+          "title": "Ramadan Kareem & Gaya Hidup Sahur/Buka Puasa — Ilustrasi Batik Motif Nusantara",
+          "category": "Ilustrasi",
+          "formatType": "Isolated Background",
+          "visualStyle": "Batik Motif Nusantara",
+          "platforms": {
+            "adobeStock": {
+              "score": 99,
+              "reason": "Brand mencari ilustrasi Ramadan Kareem & Gaya Hidup Sahur/Buka Puasa yang fleksibel untuk materi kampanye dan media sosial."
+            },
+            "vecteezy": {
+              "score": 98,
+              "reason": "Desainer grafis memborong ilustrasi Ramadan Kareem & Gaya Hidup Sahur/Buka Puasa untuk layout, poster, dan media sosial."
+            },
+            "dreamstime": {
+              "score": 99,
+              "reason": "Blog dan media editorial memakai ilustrasi Ramadan Kareem & Gaya Hidup Sahur/Buka Puasa untuk artikel musiman."
+            }
+          },
+          "demandScore": 99,
+          "growthPercent": -4.6,
+          "competitionLevel": "High",
+          "seasonalWindow": "63 Hari Menuju Puncak Buyer",
+          "daysUntilPeak": 63,
+          "productionPrompt": "Flat vector illustration for Ramadan Kareem & Sahur/Iftar Lifestyle: family breaking fast together at iftar, dates, lanterns and mosque silhouette at dusk, warm Ramadan atmosphere. Isolated Background, Batik Motif Nusantara style, clean vector paths, bold outlines, limited matte palette, isolated on transparent background, scalable, no text",
+          "seoTitle": "Batik Motif Nusantara Illustration for Ramadan Kareem & Sahur/Iftar Lifestyle",
+          "keywords": [
+            "ramadan",
+            "iftar",
+            "sahur",
+            "ramadan lantern",
+            "muslim family",
+            "islamic",
+            "illustration",
+            "vector illustration",
+            "isolated illustration",
+            "flat design",
+            "graphic design",
+            "isolated background",
+            "batik motif nusantara",
+            "template",
+            "seasonal"
+          ],
+          "agentLogs": "Agen 01–05: Ramadan Kareem & Gaya Hidup Sahur/Buka Puasa · skor 99 · High · 63 hari menuju puncak buyer."
+        },
+        {
+          "id": "f-20270101-07",
+          "title": "FinTech & Perbankan Digital Q1 — Foto Aerial Drone View",
+          "category": "Foto",
+          "formatType": "Scene Penuh",
+          "visualStyle": "Aerial Drone View",
+          "platforms": {
+            "adobeStock": {
+              "score": 99,
+              "reason": "Agensi dan brand mencari foto autentik FinTech & Perbankan Digital Q1 untuk materi iklan dan kampanye."
+            },
+            "vecteezy": {
+              "score": 96,
+              "reason": "Desainer grafis memakai foto FinTech & Perbankan Digital Q1 sebagai elemen pendukung layout dan mockup."
+            },
+            "dreamstime": {
+              "score": 97,
+              "reason": "Media dan blog musiman mencari foto FinTech & Perbankan Digital Q1 dengan latar bersih dan subjek jelas."
+            }
+          },
+          "demandScore": 98,
+          "growthPercent": 15.2,
+          "competitionLevel": "High",
+          "seasonalWindow": "50 Hari Menuju Puncak Buyer",
+          "daysUntilPeak": 50,
+          "productionPrompt": "Professional stock photo for Q1 FinTech & Digital Banking: person paying with smartphone, digital wallet and contactless payment terminal, modern fintech app interface. Scene Penuh composition, Aerial Drone View style, shot on 50mm lens, natural lighting, sharp focus, high resolution, commercial photography, no text, no watermark",
+          "seoTitle": "Aerial Drone View Photo for Q1 FinTech & Digital Banking",
+          "keywords": [
+            "fintech",
+            "digital banking",
+            "mobile payment",
+            "digital wallet",
+            "contactless",
+            "online finance",
+            "stock photo",
+            "high resolution photo",
+            "authentic photography",
+            "lifestyle",
+            "copy space",
+            "scene penuh",
+            "aerial drone view",
+            "seasonal",
+            "advertising"
+          ],
+          "agentLogs": "Agen 01–05: FinTech & Perbankan Digital Q1 · skor 98 · High · 50 hari menuju puncak buyer."
+        },
+        {
+          "id": "f-20270101-02",
+          "title": "Pembaruan Musim Semi & Ramah Lingkungan — Foto Moody Low-Key",
+          "category": "Foto",
+          "formatType": "Copy Space",
+          "visualStyle": "Moody Low-Key",
+          "platforms": {
+            "adobeStock": {
+              "score": 99,
+              "reason": "Agensi dan brand mencari foto autentik Pembaruan Musim Semi & Ramah Lingkungan untuk materi iklan dan kampanye."
+            },
+            "vecteezy": {
+              "score": 96,
+              "reason": "Desainer grafis memakai foto Pembaruan Musim Semi & Ramah Lingkungan sebagai elemen pendukung layout dan mockup."
+            },
+            "dreamstime": {
+              "score": 99,
+              "reason": "Media dan blog musiman mencari foto Pembaruan Musim Semi & Ramah Lingkungan dengan latar bersih dan subjek jelas."
+            }
+          },
+          "demandScore": 96,
+          "growthPercent": 6.8,
+          "competitionLevel": "High",
+          "seasonalWindow": "78 Hari Menuju Puncak Buyer",
+          "daysUntilPeak": 78,
+          "productionPrompt": "Professional stock photo for Spring Renewal & Eco-Friendly: fresh green sprouts, hands planting a seedling, eco-friendly reusable products and spring blossoms. Copy Space composition, Moody Low-Key style, shot on 50mm lens, natural lighting, sharp focus, high resolution, commercial photography, no text, no watermark",
+          "seoTitle": "Moody Low-Key Photo for Spring Renewal & Eco-Friendly",
+          "keywords": [
+            "spring renewal",
+            "eco friendly",
+            "sustainability",
+            "green living",
+            "planting",
+            "recycling",
+            "stock photo",
+            "high resolution photo",
+            "authentic photography",
+            "lifestyle",
+            "copy space",
+            "moody low-key",
+            "premium",
+            "banner",
+            "social media"
+          ],
+          "agentLogs": "Agen 01–05: Pembaruan Musim Semi & Ramah Lingkungan · skor 96 · High · 78 hari menuju puncak buyer."
+        },
+        {
+          "id": "f-20270101-03",
+          "title": "FinTech & Perbankan Digital Q1 — Foto Macro Close-up",
+          "category": "Foto",
+          "formatType": "Subjek Isolasi (BG polos)",
+          "visualStyle": "Macro Close-up",
+          "platforms": {
+            "adobeStock": {
+              "score": 98,
+              "reason": "Agensi dan brand mencari foto autentik FinTech & Perbankan Digital Q1 untuk materi iklan dan kampanye."
+            },
+            "vecteezy": {
+              "score": 91,
+              "reason": "Desainer grafis memakai foto FinTech & Perbankan Digital Q1 sebagai elemen pendukung layout dan mockup."
+            },
+            "dreamstime": {
+              "score": 98,
+              "reason": "Media dan blog musiman mencari foto FinTech & Perbankan Digital Q1 dengan latar bersih dan subjek jelas."
+            }
+          },
+          "demandScore": 96,
+          "growthPercent": 1.4,
+          "competitionLevel": "High",
+          "seasonalWindow": "50 Hari Menuju Puncak Buyer",
+          "daysUntilPeak": 50,
+          "productionPrompt": "Professional stock photo for Q1 FinTech & Digital Banking: person paying with smartphone, digital wallet and contactless payment terminal, modern fintech app interface. Subjek Isolasi (BG polos) composition, Macro Close-up style, shot on 50mm lens, natural lighting, sharp focus, high resolution, commercial photography, no text, no watermark",
+          "seoTitle": "Macro Close-up Photo for Q1 FinTech & Digital Banking",
+          "keywords": [
+            "fintech",
+            "digital banking",
+            "mobile payment",
+            "digital wallet",
+            "contactless",
+            "online finance",
+            "stock photo",
+            "high resolution photo",
+            "authentic photography",
+            "lifestyle",
+            "copy space",
+            "subjek isolasi",
+            "bg polos",
+            "macro close-up",
+            "website"
+          ],
+          "agentLogs": "Agen 01–05: FinTech & Perbankan Digital Q1 · skor 96 · High · 50 hari menuju puncak buyer."
+        },
+        {
+          "id": "f-20270101-06",
+          "title": "Pembaruan Musim Semi & Ramah Lingkungan — Foto Macro Close-up",
+          "category": "Foto",
+          "formatType": "Copy Space",
+          "visualStyle": "Macro Close-up",
+          "platforms": {
+            "adobeStock": {
+              "score": 99,
+              "reason": "Agensi dan brand mencari foto autentik Pembaruan Musim Semi & Ramah Lingkungan untuk materi iklan dan kampanye."
+            },
+            "vecteezy": {
+              "score": 95,
+              "reason": "Desainer grafis memakai foto Pembaruan Musim Semi & Ramah Lingkungan sebagai elemen pendukung layout dan mockup."
+            },
+            "dreamstime": {
+              "score": 99,
+              "reason": "Media dan blog musiman mencari foto Pembaruan Musim Semi & Ramah Lingkungan dengan latar bersih dan subjek jelas."
+            }
+          },
+          "demandScore": 96,
+          "growthPercent": 15.2,
+          "competitionLevel": "High",
+          "seasonalWindow": "78 Hari Menuju Puncak Buyer",
+          "daysUntilPeak": 78,
+          "productionPrompt": "Professional stock photo for Spring Renewal & Eco-Friendly: fresh green sprouts, hands planting a seedling, eco-friendly reusable products and spring blossoms. Copy Space composition, Macro Close-up style, shot on 50mm lens, natural lighting, sharp focus, high resolution, commercial photography, no text, no watermark",
+          "seoTitle": "Macro Close-up Photo for Spring Renewal & Eco-Friendly",
+          "keywords": [
+            "spring renewal",
+            "eco friendly",
+            "sustainability",
+            "green living",
+            "planting",
+            "recycling",
+            "stock photo",
+            "high resolution photo",
+            "authentic photography",
+            "lifestyle",
+            "copy space",
+            "macro close-up",
+            "trending",
+            "presentation",
+            "website"
+          ],
+          "agentLogs": "Agen 01–05: Pembaruan Musim Semi & Ramah Lingkungan · skor 96 · High · 78 hari menuju puncak buyer."
+        },
+        {
+          "id": "v-20270101-03",
+          "title": "Pembaruan Musim Semi & Ramah Lingkungan — Video Animasi 2D Flat / Motion Graphic",
+          "category": "Video",
+          "formatType": "Animasi 2D Flat / Motion Graphic",
+          "visualStyle": "Animasi 2D Flat / Motion Graphic",
+          "videoMeta": {
+            "aspectRatio": "9:16 Vertikal",
+            "cameraMovement": "Orbit",
+            "loopType": "Looping Mulus"
+          },
+          "platforms": {
+            "adobeStock": {
+              "score": 99,
+              "reason": "Agensi iklan memborong video 4K looping untuk kampanye Pembaruan Musim Semi & Ramah Lingkungan — butuh copy space dan motion sinematik."
+            },
+            "vecteezy": {
+              "score": 92,
+              "reason": "Kreator konten memakai footage Pembaruan Musim Semi & Ramah Lingkungan untuk template video dan proyek motion cepat."
+            },
+            "dreamstime": {
+              "score": 95,
+              "reason": "Media editorial memakai footage Pembaruan Musim Semi & Ramah Lingkungan untuk liputan dan konten musiman."
+            }
+          },
+          "demandScore": 95,
+          "growthPercent": -4.8,
+          "competitionLevel": "High",
+          "seasonalWindow": "78 Hari Menuju Puncak Buyer",
+          "daysUntilPeak": 78,
+          "productionPrompt": "Animasi 2D Flat / Motion Graphic stock video for Spring Renewal & Eco-Friendly: fresh green sprouts, hands planting a seedling, eco-friendly reusable products and spring blossoms. smooth orbiting camera movement, 9:16 Vertikal aspect ratio, seamless loop, 4K ultra HD, smooth professional motion, vibrant commercial colours, high production value, no text, no watermark",
+          "seoTitle": "Animasi 2D Flat / Motion Graphic Video for Spring Renewal & Eco-Friendly",
+          "keywords": [
+            "spring renewal",
+            "eco friendly",
+            "sustainability",
+            "green living",
+            "planting",
+            "recycling",
+            "4k video",
+            "looping video",
+            "cinematic footage",
+            "stock video",
+            "motion background",
+            "animasi 2d flat / motion graphic",
+            "premium",
+            "festive",
+            "advertising"
+          ],
+          "agentLogs": "Agen 01–05: Pembaruan Musim Semi & Ramah Lingkungan · skor 95 · High · 78 hari menuju puncak buyer."
+        },
+        {
+          "id": "i-20270101-02",
+          "title": "Pembaruan Musim Semi & Ramah Lingkungan — Ilustrasi Floral Botanical Flat",
+          "category": "Ilustrasi",
+          "formatType": "Isolated Background",
+          "visualStyle": "Floral Botanical Flat",
+          "platforms": {
+            "adobeStock": {
+              "score": 96,
+              "reason": "Brand mencari ilustrasi Pembaruan Musim Semi & Ramah Lingkungan yang fleksibel untuk materi kampanye dan media sosial."
+            },
+            "vecteezy": {
+              "score": 96,
+              "reason": "Desainer grafis memborong ilustrasi Pembaruan Musim Semi & Ramah Lingkungan untuk layout, poster, dan media sosial."
+            },
+            "dreamstime": {
+              "score": 96,
+              "reason": "Blog dan media editorial memakai ilustrasi Pembaruan Musim Semi & Ramah Lingkungan untuk artikel musiman."
+            }
+          },
+          "demandScore": 95,
+          "growthPercent": -3.7,
+          "competitionLevel": "High",
+          "seasonalWindow": "78 Hari Menuju Puncak Buyer",
+          "daysUntilPeak": 78,
+          "productionPrompt": "Flat vector illustration for Spring Renewal & Eco-Friendly: fresh green sprouts, hands planting a seedling, eco-friendly reusable products and spring blossoms. Isolated Background, Floral Botanical Flat style, clean vector paths, bold outlines, limited matte palette, isolated on transparent background, scalable, no text",
+          "seoTitle": "Floral Botanical Flat Illustration for Spring Renewal & Eco-Friendly",
+          "keywords": [
+            "spring renewal",
+            "eco friendly",
+            "sustainability",
+            "green living",
+            "planting",
+            "recycling",
+            "illustration",
+            "vector illustration",
+            "isolated illustration",
+            "flat design",
+            "graphic design",
+            "isolated background",
+            "floral botanical flat",
+            "design element",
+            "celebration"
+          ],
+          "agentLogs": "Agen 01–05: Pembaruan Musim Semi & Ramah Lingkungan · skor 95 · High · 78 hari menuju puncak buyer."
+        },
+        {
+          "id": "i-20270101-01",
+          "title": "Hari Valentine & Hadiah Romantis — Ilustrasi Memphis Pattern",
+          "category": "Ilustrasi",
+          "formatType": "Ilustrasi Full Layar",
+          "visualStyle": "Memphis Pattern",
+          "platforms": {
+            "adobeStock": {
+              "score": 94,
+              "reason": "Brand mencari ilustrasi Hari Valentine & Hadiah Romantis yang fleksibel untuk materi kampanye dan media sosial."
+            },
+            "vecteezy": {
+              "score": 97,
+              "reason": "Desainer grafis memborong ilustrasi Hari Valentine & Hadiah Romantis untuk layout, poster, dan media sosial."
+            },
+            "dreamstime": {
+              "score": 98,
+              "reason": "Blog dan media editorial memakai ilustrasi Hari Valentine & Hadiah Romantis untuk artikel musiman."
+            }
+          },
+          "demandScore": 92,
+          "growthPercent": 12,
+          "competitionLevel": "Medium",
+          "seasonalWindow": "44 Hari Menuju Puncak Buyer",
+          "daysUntilPeak": 44,
+          "productionPrompt": "Flat vector illustration for Valentine's Day & Romantic Gifting: romantic couple exchanging gifts, red roses, heart-shaped balloons and chocolates in soft warm light. Ilustrasi Full Layar, Memphis Pattern style, clean vector paths, bold outlines, limited matte palette, isolated on transparent background, scalable, no text",
+          "seoTitle": "Memphis Pattern Illustration for Valentine's Day & Romantic Gifting",
+          "keywords": [
+            "valentines day",
+            "romantic gift",
+            "red roses",
+            "couple in love",
+            "heart",
+            "romantic dinner",
+            "illustration",
+            "vector illustration",
+            "isolated illustration",
+            "flat design",
+            "graphic design",
+            "ilustrasi full layar",
+            "memphis pattern",
+            "trending",
+            "website"
+          ],
+          "agentLogs": "Agen 01–05: Hari Valentine & Hadiah Romantis · skor 92 · Medium · 44 hari menuju puncak buyer."
+        },
+        {
+          "id": "x-20270101-01",
+          "title": "Hari Valentine & Hadiah Romantis — Vektor Icon Set",
+          "category": "Vector",
+          "formatType": "Icon Set",
+          "visualStyle": "Flat Design",
+          "platforms": {
+            "adobeStock": {
+              "score": 93,
+              "reason": "Desainer agensi butuh vektor Hari Valentine & Hadiah Romantis yang mudah diedit untuk materi komersial."
+            },
+            "vecteezy": {
+              "score": 98,
+              "reason": "Desainer grafis memborong Icon Set Hari Valentine & Hadiah Romantis — format siap pakai untuk layout, branding, dan template."
+            },
+            "dreamstime": {
+              "score": 87,
+              "reason": "Media dan blog memakai vektor Hari Valentine & Hadiah Romantis untuk ilustrasi artikel dan infografis."
+            }
+          },
+          "demandScore": 92,
+          "growthPercent": 9.2,
+          "competitionLevel": "Medium",
+          "seasonalWindow": "44 Hari Menuju Puncak Buyer",
+          "daysUntilPeak": 44,
+          "productionPrompt": "Clean vector graphic for Valentine's Day & Romantic Gifting: romantic couple exchanging gifts, red roses, heart-shaped balloons and chocolates in soft warm light. Icon Set, Flat Design style, smooth bezier curves, editable vector paths, isolated on transparent background, print-ready, no text",
+          "seoTitle": "Icon Set Vector for Valentine's Day & Romantic Gifting",
+          "keywords": [
+            "valentines day",
+            "romantic gift",
+            "red roses",
+            "couple in love",
+            "heart",
+            "romantic dinner",
+            "vector graphic",
+            "flat vector",
+            "scalable vector",
+            "printable",
+            "icon set",
+            "flat design",
+            "festive",
+            "design element",
+            "advertising"
+          ],
+          "agentLogs": "Agen 01–05: Hari Valentine & Hadiah Romantis · skor 92 · Medium · 44 hari menuju puncak buyer."
+        },
+        {
+          "id": "v-20270101-05",
+          "title": "Lebaran & Mudik dan Hampers — Video Looping Background Abstrak",
+          "category": "Video",
+          "formatType": "Looping Background Abstrak",
+          "visualStyle": "Looping Background Abstrak",
+          "videoMeta": {
+            "aspectRatio": "9:16 Vertikal",
+            "cameraMovement": "Drone",
+            "loopType": "Looping Mulus"
+          },
+          "platforms": {
+            "adobeStock": {
+              "score": 93,
+              "reason": "Agensi iklan memborong video 4K looping untuk kampanye Lebaran & Mudik dan Hampers — butuh copy space dan motion sinematik."
+            },
+            "vecteezy": {
+              "score": 85,
+              "reason": "Kreator konten memakai footage Lebaran & Mudik dan Hampers untuk template video dan proyek motion cepat."
+            },
+            "dreamstime": {
+              "score": 85,
+              "reason": "Media editorial memakai footage Lebaran & Mudik dan Hampers untuk liputan dan konten musiman."
+            }
+          },
+          "demandScore": 88,
+          "growthPercent": 8.8,
+          "competitionLevel": "Medium",
+          "seasonalWindow": "99 Hari Menuju Puncak Buyer",
+          "daysUntilPeak": 99,
+          "productionPrompt": "Looping Background Abstrak stock video for Eid al-Fitr / Lebaran Homecoming & Hampers: Indonesian family in festive clothes celebrating Eid, ketupat, gift hampers and homecoming journey. aerial drone camera movement, 9:16 Vertikal aspect ratio, seamless loop, 4K ultra HD, smooth professional motion, vibrant commercial colours, high production value, no text, no watermark",
+          "seoTitle": "Looping Background Abstrak Video for Eid al-Fitr / Lebaran Homecoming & Hampers",
+          "keywords": [
+            "eid al fitr",
+            "lebaran",
+            "mudik",
+            "homecoming",
+            "ketupat",
+            "eid hamper",
+            "4k video",
+            "looping video",
+            "cinematic footage",
+            "stock video",
+            "motion background",
+            "looping background abstrak",
+            "festive",
+            "template",
+            "social media"
+          ],
+          "agentLogs": "Agen 01–05: Lebaran & Mudik dan Hampers · skor 88 · Medium · 99 hari menuju puncak buyer."
+        },
+        {
+          "id": "f-20270101-01",
+          "title": "Perayaan Imlek — Foto Food Editorial",
+          "category": "Foto",
+          "formatType": "Scene Penuh",
+          "visualStyle": "Food Editorial",
+          "platforms": {
+            "adobeStock": {
+              "score": 90,
+              "reason": "Agensi dan brand mencari foto autentik Perayaan Imlek untuk materi iklan dan kampanye."
+            },
+            "vecteezy": {
+              "score": 82,
+              "reason": "Desainer grafis memakai foto Perayaan Imlek sebagai elemen pendukung layout dan mockup."
+            },
+            "dreamstime": {
+              "score": 87,
+              "reason": "Media dan blog musiman mencari foto Perayaan Imlek dengan latar bersih dan subjek jelas."
+            }
+          },
+          "demandScore": 87,
+          "growthPercent": 3.5,
+          "competitionLevel": "Medium",
+          "seasonalWindow": "36 Hari Menuju Puncak Buyer",
+          "daysUntilPeak": 36,
+          "productionPrompt": "Professional stock photo for Chinese New Year / Imlek Celebration: red lanterns, golden fire goat mascot, hongbao envelopes, plum blossoms and festive Chinese New Year street decorations. Scene Penuh composition, Food Editorial style, shot on 50mm lens, natural lighting, sharp focus, high resolution, commercial photography, no text, no watermark",
+          "seoTitle": "Food Editorial Photo for Chinese New Year / Imlek Celebration",
+          "keywords": [
+            "chinese new year",
+            "lunar new year",
+            "imlek",
+            "fire goat",
+            "red lantern",
+            "hongbao",
+            "stock photo",
+            "high resolution photo",
+            "authentic photography",
+            "lifestyle",
+            "copy space",
+            "scene penuh",
+            "food editorial",
+            "website",
+            "marketing campaign"
+          ],
+          "agentLogs": "Agen 01–05: Perayaan Imlek · skor 87 · Medium · 36 hari menuju puncak buyer."
+        },
+        {
+          "id": "x-20270101-06",
+          "title": "Lebaran & Mudik dan Hampers — Vektor Icon Set",
+          "category": "Vector",
+          "formatType": "Icon Set",
+          "visualStyle": "Banner Template",
+          "platforms": {
+            "adobeStock": {
+              "score": 81,
+              "reason": "Desainer agensi butuh vektor Lebaran & Mudik dan Hampers yang mudah diedit untuk materi komersial."
+            },
+            "vecteezy": {
+              "score": 93,
+              "reason": "Desainer grafis memborong Icon Set Lebaran & Mudik dan Hampers — format siap pakai untuk layout, branding, dan template."
+            },
+            "dreamstime": {
+              "score": 85,
+              "reason": "Media dan blog memakai vektor Lebaran & Mudik dan Hampers untuk ilustrasi artikel dan infografis."
+            }
+          },
+          "demandScore": 86,
+          "growthPercent": -1.5,
+          "competitionLevel": "Medium",
+          "seasonalWindow": "99 Hari Menuju Puncak Buyer",
+          "daysUntilPeak": 99,
+          "productionPrompt": "Clean vector graphic for Eid al-Fitr / Lebaran Homecoming & Hampers: Indonesian family in festive clothes celebrating Eid, ketupat, gift hampers and homecoming journey. Icon Set, Banner Template style, smooth bezier curves, editable vector paths, isolated on transparent background, print-ready, no text",
+          "seoTitle": "Icon Set Vector for Eid al-Fitr / Lebaran Homecoming & Hampers",
+          "keywords": [
+            "eid al fitr",
+            "lebaran",
+            "mudik",
+            "homecoming",
+            "ketupat",
+            "eid hamper",
+            "vector graphic",
+            "flat vector",
+            "scalable vector",
+            "printable",
+            "icon set",
+            "banner template",
+            "background",
+            "trending",
+            "banner"
+          ],
+          "agentLogs": "Agen 01–05: Lebaran & Mudik dan Hampers · skor 86 · Medium · 99 hari menuju puncak buyer."
+        },
+        {
+          "id": "x-20270101-02",
+          "title": "Perayaan Imlek — Vektor Sticker Pack",
+          "category": "Vector",
+          "formatType": "Sticker Pack",
+          "visualStyle": "Anime / Kartun Vektor",
+          "platforms": {
+            "adobeStock": {
+              "score": 84,
+              "reason": "Desainer agensi butuh vektor Perayaan Imlek yang mudah diedit untuk materi komersial."
+            },
+            "vecteezy": {
+              "score": 88,
+              "reason": "Desainer grafis memborong Sticker Pack Perayaan Imlek — format siap pakai untuk layout, branding, dan template."
+            },
+            "dreamstime": {
+              "score": 85,
+              "reason": "Media dan blog memakai vektor Perayaan Imlek untuk ilustrasi artikel dan infografis."
+            }
+          },
+          "demandScore": 85,
+          "growthPercent": 11.5,
+          "competitionLevel": "Low",
+          "seasonalWindow": "36 Hari Menuju Puncak Buyer",
+          "daysUntilPeak": 36,
+          "productionPrompt": "Clean vector graphic for Chinese New Year / Imlek Celebration: red lanterns, golden fire goat mascot, hongbao envelopes, plum blossoms and festive Chinese New Year street decorations. Sticker Pack, Anime / Kartun Vektor style, smooth bezier curves, editable vector paths, isolated on transparent background, print-ready, no text",
+          "seoTitle": "Sticker Pack Vector for Chinese New Year / Imlek Celebration",
+          "keywords": [
+            "chinese new year",
+            "lunar new year",
+            "imlek",
+            "fire goat",
+            "red lantern",
+            "hongbao",
+            "vector graphic",
+            "flat vector",
+            "scalable vector",
+            "printable",
+            "icon set",
+            "sticker pack",
+            "anime / kartun vektor",
+            "festive",
+            "social media"
+          ],
+          "agentLogs": "Agen 01–05: Perayaan Imlek · skor 85 · Low · 36 hari menuju puncak buyer."
+        },
+        {
+          "id": "x-20270101-05",
+          "title": "Hari Bumi & Energi Hijau — Vektor Icon Set",
+          "category": "Vector",
+          "formatType": "Icon Set",
+          "visualStyle": "Ikon Siluet Minimalis",
+          "platforms": {
+            "adobeStock": {
+              "score": 80,
+              "reason": "Desainer agensi butuh vektor Hari Bumi & Energi Hijau yang mudah diedit untuk materi komersial."
+            },
+            "vecteezy": {
+              "score": 85,
+              "reason": "Desainer grafis memborong Icon Set Hari Bumi & Energi Hijau — format siap pakai untuk layout, branding, dan template."
+            },
+            "dreamstime": {
+              "score": 79,
+              "reason": "Media dan blog memakai vektor Hari Bumi & Energi Hijau untuk ilustrasi artikel dan infografis."
+            }
+          },
+          "demandScore": 80,
+          "growthPercent": 2.4,
+          "competitionLevel": "Low",
+          "seasonalWindow": "111 Hari Menuju Puncak Buyer",
+          "daysUntilPeak": 111,
+          "productionPrompt": "Clean vector graphic for Earth Day & Green Energy Sustainability: wind turbines and solar panels in green fields, hands holding planet earth, clean energy concept. Icon Set, Ikon Siluet Minimalis style, smooth bezier curves, editable vector paths, isolated on transparent background, print-ready, no text",
+          "seoTitle": "Icon Set Vector for Earth Day & Green Energy Sustainability",
+          "keywords": [
+            "earth day",
+            "green energy",
+            "solar panels",
+            "wind turbine",
+            "sustainability",
+            "climate action",
+            "vector graphic",
+            "flat vector",
+            "scalable vector",
+            "printable",
+            "icon set",
+            "ikon siluet minimalis",
+            "premium",
+            "presentation",
+            "blog"
+          ],
+          "agentLogs": "Agen 01–05: Hari Bumi & Energi Hijau · skor 80 · Low · 111 hari menuju puncak buyer."
+        },
+        {
+          "id": "i-20270101-04",
+          "title": "Privasi Data & Keamanan Siber — Ilustrasi Hand-drawn Doodle",
+          "category": "Ilustrasi",
+          "formatType": "Ilustrasi Full Layar",
+          "visualStyle": "Hand-drawn Doodle",
+          "platforms": {
+            "adobeStock": {
+              "score": 77,
+              "reason": "Brand mencari ilustrasi Privasi Data & Keamanan Siber yang fleksibel untuk materi kampanye dan media sosial."
+            },
+            "vecteezy": {
+              "score": 76,
+              "reason": "Desainer grafis memborong ilustrasi Privasi Data & Keamanan Siber untuk layout, poster, dan media sosial."
+            },
+            "dreamstime": {
+              "score": 80,
+              "reason": "Blog dan media editorial memakai ilustrasi Privasi Data & Keamanan Siber untuk artikel musiman."
+            }
+          },
+          "demandScore": 77,
+          "growthPercent": -7.9,
+          "competitionLevel": "Low",
+          "seasonalWindow": "27 Hari Menuju Puncak Buyer",
+          "daysUntilPeak": 27,
+          "productionPrompt": "Flat vector illustration for Data Privacy & Cybersecurity: digital padlock, shield and encrypted data streams over a laptop, cyber security concept with blue glow. Ilustrasi Full Layar, Hand-drawn Doodle style, clean vector paths, bold outlines, limited matte palette, isolated on transparent background, scalable, no text",
+          "seoTitle": "Hand-drawn Doodle Illustration for Data Privacy & Cybersecurity",
+          "keywords": [
+            "data privacy",
+            "cybersecurity",
+            "digital security",
+            "encryption",
+            "online safety",
+            "password protection",
+            "illustration",
+            "vector illustration",
+            "isolated illustration",
+            "flat design",
+            "graphic design",
+            "ilustrasi full layar",
+            "hand-drawn doodle",
+            "print design",
+            "best seller"
+          ],
+          "agentLogs": "Agen 01–05: Privasi Data & Keamanan Siber · skor 77 · Low · 27 hari menuju puncak buyer."
+        },
+        {
+          "id": "v-20270101-01",
+          "title": "Privasi Data & Keamanan Siber — Video Timelapse",
+          "category": "Video",
+          "formatType": "Timelapse",
+          "visualStyle": "Timelapse",
+          "videoMeta": {
+            "aspectRatio": "9:16 Vertikal",
+            "cameraMovement": "Diam / Static",
+            "loopType": "Klip Biasa"
+          },
+          "platforms": {
+            "adobeStock": {
+              "score": 76,
+              "reason": "Agensi iklan memborong video 4K looping untuk kampanye Privasi Data & Keamanan Siber — butuh copy space dan motion sinematik."
+            },
+            "vecteezy": {
+              "score": 77,
+              "reason": "Kreator konten memakai footage Privasi Data & Keamanan Siber untuk template video dan proyek motion cepat."
+            },
+            "dreamstime": {
+              "score": 74,
+              "reason": "Media editorial memakai footage Privasi Data & Keamanan Siber untuk liputan dan konten musiman."
+            }
+          },
+          "demandScore": 76,
+          "growthPercent": 4.3,
+          "competitionLevel": "Low",
+          "seasonalWindow": "27 Hari Menuju Puncak Buyer",
+          "daysUntilPeak": 27,
+          "productionPrompt": "Timelapse stock video for Data Privacy & Cybersecurity: digital padlock, shield and encrypted data streams over a laptop, cyber security concept with blue glow. static tripod shot camera movement, 9:16 Vertikal aspect ratio, standard clip, 4K ultra HD, smooth professional motion, vibrant commercial colours, high production value, no text, no watermark",
+          "seoTitle": "Timelapse Video for Data Privacy & Cybersecurity",
+          "keywords": [
+            "data privacy",
+            "cybersecurity",
+            "digital security",
+            "encryption",
+            "online safety",
+            "password protection",
+            "4k video",
+            "looping video",
+            "cinematic footage",
+            "stock video",
+            "motion background",
+            "timelapse",
+            "print design",
+            "commercial use",
+            "seasonal"
+          ],
+          "agentLogs": "Agen 01–05: Privasi Data & Keamanan Siber · skor 76 · Low · 27 hari menuju puncak buyer."
+        },
+        {
+          "id": "v-20270101-07",
+          "title": "Flash Sale E-Commerce Q2 — Video Slow Motion Makro",
+          "category": "Video",
+          "formatType": "Slow Motion Makro",
+          "visualStyle": "Slow Motion Makro",
+          "videoMeta": {
+            "aspectRatio": "16:9 Horizontal",
+            "cameraMovement": "Zoom in",
+            "loopType": "Klip Biasa"
+          },
+          "platforms": {
+            "adobeStock": {
+              "score": 77,
+              "reason": "Agensi iklan memborong video 4K looping untuk kampanye Flash Sale E-Commerce Q2 — butuh copy space dan motion sinematik."
+            },
+            "vecteezy": {
+              "score": 73,
+              "reason": "Kreator konten memakai footage Flash Sale E-Commerce Q2 untuk template video dan proyek motion cepat."
+            },
+            "dreamstime": {
+              "score": 71,
+              "reason": "Media editorial memakai footage Flash Sale E-Commerce Q2 untuk liputan dan konten musiman."
+            }
+          },
+          "demandScore": 76,
+          "growthPercent": 4.2,
+          "competitionLevel": "Low",
+          "seasonalWindow": "114 Hari Menuju Puncak Buyer",
+          "daysUntilPeak": 114,
+          "productionPrompt": "Slow Motion Makro stock video for Q2 E-Commerce Flash Sale: online shopping concept with smartphone, sale tags, discount badges and delivery boxes. slow zoom in camera movement, 16:9 Horizontal aspect ratio, standard clip, 4K ultra HD, smooth professional motion, vibrant commercial colours, high production value, no text, no watermark",
+          "seoTitle": "Slow Motion Makro Video for Q2 E-Commerce Flash Sale",
+          "keywords": [
+            "flash sale",
+            "ecommerce",
+            "online shopping",
+            "discount",
+            "sale promo",
+            "mega sale",
+            "4k video",
+            "looping video",
+            "cinematic footage",
+            "stock video",
+            "motion background",
+            "slow motion makro",
+            "template",
+            "print design",
+            "banner"
+          ],
+          "agentLogs": "Agen 01–05: Flash Sale E-Commerce Q2 · skor 76 · Low · 114 hari menuju puncak buyer."
+        },
+        {
+          "id": "f-20270101-05",
+          "title": "Hari Bumi & Energi Hijau — Foto Blue Hour Twilight",
+          "category": "Foto",
+          "formatType": "Scene Penuh",
+          "visualStyle": "Blue Hour Twilight",
+          "platforms": {
+            "adobeStock": {
+              "score": 79,
+              "reason": "Agensi dan brand mencari foto autentik Hari Bumi & Energi Hijau untuk materi iklan dan kampanye."
+            },
+            "vecteezy": {
+              "score": 75,
+              "reason": "Desainer grafis memakai foto Hari Bumi & Energi Hijau sebagai elemen pendukung layout dan mockup."
+            },
+            "dreamstime": {
+              "score": 78,
+              "reason": "Media dan blog musiman mencari foto Hari Bumi & Energi Hijau dengan latar bersih dan subjek jelas."
+            }
+          },
+          "demandScore": 76,
+          "growthPercent": 17,
+          "competitionLevel": "Low",
+          "seasonalWindow": "111 Hari Menuju Puncak Buyer",
+          "daysUntilPeak": 111,
+          "productionPrompt": "Professional stock photo for Earth Day & Green Energy Sustainability: wind turbines and solar panels in green fields, hands holding planet earth, clean energy concept. Scene Penuh composition, Blue Hour Twilight style, shot on 50mm lens, natural lighting, sharp focus, high resolution, commercial photography, no text, no watermark",
+          "seoTitle": "Blue Hour Twilight Photo for Earth Day & Green Energy Sustainability",
+          "keywords": [
+            "earth day",
+            "green energy",
+            "solar panels",
+            "wind turbine",
+            "sustainability",
+            "climate action",
+            "stock photo",
+            "high resolution photo",
+            "authentic photography",
+            "lifestyle",
+            "copy space",
+            "scene penuh",
+            "blue hour twilight",
+            "print design",
+            "social media"
+          ],
+          "agentLogs": "Agen 01–05: Hari Bumi & Energi Hijau · skor 76 · Low · 111 hari menuju puncak buyer."
+        },
+        {
+          "id": "i-20270101-06",
+          "title": "Privasi Data & Keamanan Siber — Ilustrasi Bebas (Tanpa Gaya Khusus)",
+          "category": "Ilustrasi",
+          "formatType": "Isolated Background",
+          "visualStyle": "Bebas (Tanpa Gaya Khusus)",
+          "platforms": {
+            "adobeStock": {
+              "score": 69,
+              "reason": "Brand mencari ilustrasi Privasi Data & Keamanan Siber yang fleksibel untuk materi kampanye dan media sosial."
+            },
+            "vecteezy": {
+              "score": 78,
+              "reason": "Desainer grafis memborong ilustrasi Privasi Data & Keamanan Siber untuk layout, poster, dan media sosial."
+            },
+            "dreamstime": {
+              "score": 78,
+              "reason": "Blog dan media editorial memakai ilustrasi Privasi Data & Keamanan Siber untuk artikel musiman."
+            }
+          },
+          "demandScore": 74,
+          "growthPercent": 11,
+          "competitionLevel": "Low",
+          "seasonalWindow": "27 Hari Menuju Puncak Buyer",
+          "daysUntilPeak": 27,
+          "productionPrompt": "Flat vector illustration for Data Privacy & Cybersecurity: digital padlock, shield and encrypted data streams over a laptop, cyber security concept with blue glow. Isolated Background, Bebas (Tanpa Gaya Khusus) style, clean vector paths, bold outlines, limited matte palette, isolated on transparent background, scalable, no text",
+          "seoTitle": "Bebas (Tanpa Gaya Khusus) Illustration for Data Privacy & Cybersecurity",
+          "keywords": [
+            "data privacy",
+            "cybersecurity",
+            "digital security",
+            "encryption",
+            "online safety",
+            "password protection",
+            "illustration",
+            "vector illustration",
+            "isolated illustration",
+            "flat design",
+            "graphic design",
+            "isolated background",
+            "bebas",
+            "tanpa gaya khusus",
+            "poster"
+          ],
+          "agentLogs": "Agen 01–05: Privasi Data & Keamanan Siber · skor 74 · Low · 27 hari menuju puncak buyer."
+        },
+        {
+          "id": "x-20270101-07",
+          "title": "Privasi Data & Keamanan Siber — Vektor Sticker Pack",
+          "category": "Vector",
+          "formatType": "Sticker Pack",
+          "visualStyle": "Memphis Pattern",
+          "platforms": {
+            "adobeStock": {
+              "score": 72,
+              "reason": "Desainer agensi butuh vektor Privasi Data & Keamanan Siber yang mudah diedit untuk materi komersial."
+            },
+            "vecteezy": {
+              "score": 80,
+              "reason": "Desainer grafis memborong Sticker Pack Privasi Data & Keamanan Siber — format siap pakai untuk layout, branding, dan template."
+            },
+            "dreamstime": {
+              "score": 76,
+              "reason": "Media dan blog memakai vektor Privasi Data & Keamanan Siber untuk ilustrasi artikel dan infografis."
+            }
+          },
+          "demandScore": 74,
+          "growthPercent": 6,
+          "competitionLevel": "Low",
+          "seasonalWindow": "27 Hari Menuju Puncak Buyer",
+          "daysUntilPeak": 27,
+          "productionPrompt": "Clean vector graphic for Data Privacy & Cybersecurity: digital padlock, shield and encrypted data streams over a laptop, cyber security concept with blue glow. Sticker Pack, Memphis Pattern style, smooth bezier curves, editable vector paths, isolated on transparent background, print-ready, no text",
+          "seoTitle": "Sticker Pack Vector for Data Privacy & Cybersecurity",
+          "keywords": [
+            "data privacy",
+            "cybersecurity",
+            "digital security",
+            "encryption",
+            "online safety",
+            "password protection",
+            "vector graphic",
+            "flat vector",
+            "scalable vector",
+            "printable",
+            "icon set",
+            "sticker pack",
+            "memphis pattern",
+            "presentation",
+            "commercial use"
+          ],
+          "agentLogs": "Agen 01–05: Privasi Data & Keamanan Siber · skor 74 · Low · 27 hari menuju puncak buyer."
+        },
+        {
+          "id": "f-20270101-04",
+          "title": "Liburan Musim Panas & Wisata Tropis — Foto High-Key Bright Airy",
+          "category": "Foto",
+          "formatType": "Scene Penuh",
+          "visualStyle": "High-Key Bright Airy",
+          "platforms": {
+            "adobeStock": {
+              "score": 74,
+              "reason": "Agensi dan brand mencari foto autentik Liburan Musim Panas & Wisata Tropis untuk materi iklan dan kampanye."
+            },
+            "vecteezy": {
+              "score": 69,
+              "reason": "Desainer grafis memakai foto Liburan Musim Panas & Wisata Tropis sebagai elemen pendukung layout dan mockup."
+            },
+            "dreamstime": {
+              "score": 73,
+              "reason": "Media dan blog musiman mencari foto Liburan Musim Panas & Wisata Tropis dengan latar bersih dan subjek jelas."
+            }
+          },
+          "demandScore": 71,
+          "growthPercent": 14.1,
+          "competitionLevel": "Low",
+          "seasonalWindow": "120 Hari Menuju Puncak Buyer",
+          "daysUntilPeak": 120,
+          "productionPrompt": "Professional stock photo for Summer Vacation & Tropical Tourism Prep: tropical beach with palm trees, traveler with suitcase and sunglasses, turquoise sea and summer holiday mood. Scene Penuh composition, High-Key Bright Airy style, shot on 50mm lens, natural lighting, sharp focus, high resolution, commercial photography, no text, no watermark",
+          "seoTitle": "High-Key Bright Airy Photo for Summer Vacation & Tropical Tourism Prep",
+          "keywords": [
+            "summer vacation",
+            "tropical beach",
+            "travel",
+            "holiday",
+            "tourism",
+            "island",
+            "stock photo",
+            "high resolution photo",
+            "authentic photography",
+            "lifestyle",
+            "copy space",
+            "scene penuh",
+            "high-key bright airy",
+            "website",
+            "social media"
+          ],
+          "agentLogs": "Agen 01–05: Liburan Musim Panas & Wisata Tropis · skor 71 · Low · 120 hari menuju puncak buyer."
+        },
+        {
+          "id": "f-20270101-08",
+          "title": "Liburan Musim Panas & Wisata Tropis — Foto Product Clean Mockup",
+          "category": "Foto",
+          "formatType": "Scene Penuh",
+          "visualStyle": "Product Clean Mockup",
+          "platforms": {
+            "adobeStock": {
+              "score": 70,
+              "reason": "Agensi dan brand mencari foto autentik Liburan Musim Panas & Wisata Tropis untuk materi iklan dan kampanye."
+            },
+            "vecteezy": {
+              "score": 68,
+              "reason": "Desainer grafis memakai foto Liburan Musim Panas & Wisata Tropis sebagai elemen pendukung layout dan mockup."
+            },
+            "dreamstime": {
+              "score": 75,
+              "reason": "Media dan blog musiman mencari foto Liburan Musim Panas & Wisata Tropis dengan latar bersih dan subjek jelas."
+            }
+          },
+          "demandScore": 70,
+          "growthPercent": 12.8,
+          "competitionLevel": "Low",
+          "seasonalWindow": "120 Hari Menuju Puncak Buyer",
+          "daysUntilPeak": 120,
+          "productionPrompt": "Professional stock photo for Summer Vacation & Tropical Tourism Prep: tropical beach with palm trees, traveler with suitcase and sunglasses, turquoise sea and summer holiday mood. Scene Penuh composition, Product Clean Mockup style, shot on 50mm lens, natural lighting, sharp focus, high resolution, commercial photography, no text, no watermark",
+          "seoTitle": "Product Clean Mockup Photo for Summer Vacation & Tropical Tourism Prep",
+          "keywords": [
+            "summer vacation",
+            "tropical beach",
+            "travel",
+            "holiday",
+            "tourism",
+            "island",
+            "stock photo",
+            "high resolution photo",
+            "authentic photography",
+            "lifestyle",
+            "copy space",
+            "scene penuh",
+            "product clean mockup",
+            "website",
+            "best seller"
+          ],
+          "agentLogs": "Agen 01–05: Liburan Musim Panas & Wisata Tropis · skor 70 · Low · 120 hari menuju puncak buyer."
+        },
+        {
+          "id": "v-20270101-04",
+          "title": "Liburan Musim Panas & Wisata Tropis — Video Alam & Satwa",
+          "category": "Video",
+          "formatType": "Alam & Satwa",
+          "visualStyle": "Alam & Satwa",
+          "videoMeta": {
+            "aspectRatio": "9:16 Vertikal",
+            "cameraMovement": "Orbit",
+            "loopType": "Looping Mulus"
+          },
+          "platforms": {
+            "adobeStock": {
+              "score": 69,
+              "reason": "Agensi iklan memborong video 4K looping untuk kampanye Liburan Musim Panas & Wisata Tropis — butuh copy space dan motion sinematik."
+            },
+            "vecteezy": {
+              "score": 69,
+              "reason": "Kreator konten memakai footage Liburan Musim Panas & Wisata Tropis untuk template video dan proyek motion cepat."
+            },
+            "dreamstime": {
+              "score": 72,
+              "reason": "Media editorial memakai footage Liburan Musim Panas & Wisata Tropis untuk liputan dan konten musiman."
+            }
+          },
+          "demandScore": 69,
+          "growthPercent": -4.2,
+          "competitionLevel": "Low",
+          "seasonalWindow": "120 Hari Menuju Puncak Buyer",
+          "daysUntilPeak": 120,
+          "productionPrompt": "Alam & Satwa stock video for Summer Vacation & Tropical Tourism Prep: tropical beach with palm trees, traveler with suitcase and sunglasses, turquoise sea and summer holiday mood. smooth orbiting camera movement, 9:16 Vertikal aspect ratio, seamless loop, 4K ultra HD, smooth professional motion, vibrant commercial colours, high production value, no text, no watermark",
+          "seoTitle": "Alam & Satwa Video for Summer Vacation & Tropical Tourism Prep",
+          "keywords": [
+            "summer vacation",
+            "tropical beach",
+            "travel",
+            "holiday",
+            "tourism",
+            "island",
+            "4k video",
+            "looping video",
+            "cinematic footage",
+            "stock video",
+            "motion background",
+            "alam & satwa",
+            "seasonal",
+            "presentation",
+            "print design"
+          ],
+          "agentLogs": "Agen 01–05: Liburan Musim Panas & Wisata Tropis · skor 69 · Low · 120 hari menuju puncak buyer."
+        },
+        {
+          "id": "v-20270101-08",
+          "title": "Kesehatan Mental & Hidup Mindful — Video Olahraga & Fitness",
+          "category": "Video",
+          "formatType": "Olahraga & Fitness",
+          "visualStyle": "Olahraga & Fitness",
+          "videoMeta": {
+            "aspectRatio": "16:9 Horizontal",
+            "cameraMovement": "Pan",
+            "loopType": "Klip Biasa"
+          },
+          "platforms": {
+            "adobeStock": {
+              "score": 71,
+              "reason": "Agensi iklan memborong video 4K looping untuk kampanye Kesehatan Mental & Hidup Mindful — butuh copy space dan motion sinematik."
+            },
+            "vecteezy": {
+              "score": 67,
+              "reason": "Kreator konten memakai footage Kesehatan Mental & Hidup Mindful untuk template video dan proyek motion cepat."
+            },
+            "dreamstime": {
+              "score": 69,
+              "reason": "Media editorial memakai footage Kesehatan Mental & Hidup Mindful untuk liputan dan konten musiman."
+            }
+          },
+          "demandScore": 67,
+          "growthPercent": 5.2,
+          "competitionLevel": "Low",
+          "seasonalWindow": "129 Hari Menuju Puncak Buyer",
+          "daysUntilPeak": 129,
+          "productionPrompt": "Olahraga & Fitness stock video for Mental Health & Mindful Living: person meditating peacefully at sunrise, journaling and herbal tea, calm mindful morning routine. slow panning camera movement, 16:9 Horizontal aspect ratio, standard clip, 4K ultra HD, smooth professional motion, vibrant commercial colours, high production value, no text, no watermark",
+          "seoTitle": "Olahraga & Fitness Video for Mental Health & Mindful Living",
+          "keywords": [
+            "mental health",
+            "mindfulness",
+            "meditation",
+            "self care",
+            "stress relief",
+            "wellbeing",
+            "4k video",
+            "looping video",
+            "cinematic footage",
+            "stock video",
+            "motion background",
+            "olahraga & fitness",
+            "design element",
+            "trending",
+            "celebration"
+          ],
+          "agentLogs": "Agen 01–05: Kesehatan Mental & Hidup Mindful · skor 67 · Low · 129 hari menuju puncak buyer."
+        },
+        {
+          "id": "i-20270101-03",
+          "title": "Kesehatan Mental & Hidup Mindful — Ilustrasi Modern Flat 2.0 (Soft Gradient)",
+          "category": "Ilustrasi",
+          "formatType": "Ilustrasi Full Layar",
+          "visualStyle": "Modern Flat 2.0 (Soft Gradient)",
+          "platforms": {
+            "adobeStock": {
+              "score": 64,
+              "reason": "Brand mencari ilustrasi Kesehatan Mental & Hidup Mindful yang fleksibel untuk materi kampanye dan media sosial."
+            },
+            "vecteezy": {
+              "score": 67,
+              "reason": "Desainer grafis memborong ilustrasi Kesehatan Mental & Hidup Mindful untuk layout, poster, dan media sosial."
+            },
+            "dreamstime": {
+              "score": 68,
+              "reason": "Blog dan media editorial memakai ilustrasi Kesehatan Mental & Hidup Mindful untuk artikel musiman."
+            }
+          },
+          "demandScore": 66,
+          "growthPercent": 15.1,
+          "competitionLevel": "Low",
+          "seasonalWindow": "129 Hari Menuju Puncak Buyer",
+          "daysUntilPeak": 129,
+          "productionPrompt": "Flat vector illustration for Mental Health & Mindful Living: person meditating peacefully at sunrise, journaling and herbal tea, calm mindful morning routine. Ilustrasi Full Layar, Modern Flat 2.0 (Soft Gradient) style, clean vector paths, bold outlines, limited matte palette, isolated on transparent background, scalable, no text",
+          "seoTitle": "Modern Flat 2.0 (Soft Gradient) Illustration for Mental Health & Mindful Living",
+          "keywords": [
+            "mental health",
+            "mindfulness",
+            "meditation",
+            "self care",
+            "stress relief",
+            "wellbeing",
+            "illustration",
+            "vector illustration",
+            "isolated illustration",
+            "flat design",
+            "graphic design",
+            "ilustrasi full layar",
+            "modern flat 2.0",
+            "soft gradient",
+            "banner"
+          ],
+          "agentLogs": "Agen 01–05: Kesehatan Mental & Hidup Mindful · skor 66 · Low · 129 hari menuju puncak buyer."
+        },
+        {
+          "id": "i-20270101-07",
+          "title": "Kesehatan Mental & Hidup Mindful — Ilustrasi Bebas (Tanpa Gaya Khusus)",
+          "category": "Ilustrasi",
+          "formatType": "Ilustrasi Full Layar",
+          "visualStyle": "Bebas (Tanpa Gaya Khusus)",
+          "platforms": {
+            "adobeStock": {
+              "score": 64,
+              "reason": "Brand mencari ilustrasi Kesehatan Mental & Hidup Mindful yang fleksibel untuk materi kampanye dan media sosial."
+            },
+            "vecteezy": {
+              "score": 64,
+              "reason": "Desainer grafis memborong ilustrasi Kesehatan Mental & Hidup Mindful untuk layout, poster, dan media sosial."
+            },
+            "dreamstime": {
+              "score": 65,
+              "reason": "Blog dan media editorial memakai ilustrasi Kesehatan Mental & Hidup Mindful untuk artikel musiman."
+            }
+          },
+          "demandScore": 66,
+          "growthPercent": 13.7,
+          "competitionLevel": "Low",
+          "seasonalWindow": "129 Hari Menuju Puncak Buyer",
+          "daysUntilPeak": 129,
+          "productionPrompt": "Flat vector illustration for Mental Health & Mindful Living: person meditating peacefully at sunrise, journaling and herbal tea, calm mindful morning routine. Ilustrasi Full Layar, Bebas (Tanpa Gaya Khusus) style, clean vector paths, bold outlines, limited matte palette, isolated on transparent background, scalable, no text",
+          "seoTitle": "Bebas (Tanpa Gaya Khusus) Illustration for Mental Health & Mindful Living",
+          "keywords": [
+            "mental health",
+            "mindfulness",
+            "meditation",
+            "self care",
+            "stress relief",
+            "wellbeing",
+            "illustration",
+            "vector illustration",
+            "isolated illustration",
+            "flat design",
+            "graphic design",
+            "ilustrasi full layar",
+            "bebas",
+            "tanpa gaya khusus",
+            "editorial"
+          ],
+          "agentLogs": "Agen 01–05: Kesehatan Mental & Hidup Mindful · skor 66 · Low · 129 hari menuju puncak buyer."
+        },
+        {
+          "id": "v-20270101-06",
+          "title": "Kesehatan Mental & Hidup Mindful — Video Tutorial Langkah-demi-Langkah",
+          "category": "Video",
+          "formatType": "Tutorial Langkah-demi-Langkah",
+          "visualStyle": "Tutorial Langkah-demi-Langkah",
+          "videoMeta": {
+            "aspectRatio": "9:16 Vertikal",
+            "cameraMovement": "Orbit",
+            "loopType": "Looping Mulus"
+          },
+          "platforms": {
+            "adobeStock": {
+              "score": 67,
+              "reason": "Agensi iklan memborong video 4K looping untuk kampanye Kesehatan Mental & Hidup Mindful — butuh copy space dan motion sinematik."
+            },
+            "vecteezy": {
+              "score": 66,
+              "reason": "Kreator konten memakai footage Kesehatan Mental & Hidup Mindful untuk template video dan proyek motion cepat."
+            },
+            "dreamstime": {
+              "score": 67,
+              "reason": "Media editorial memakai footage Kesehatan Mental & Hidup Mindful untuk liputan dan konten musiman."
+            }
+          },
+          "demandScore": 65,
+          "growthPercent": 6.3,
+          "competitionLevel": "Low",
+          "seasonalWindow": "129 Hari Menuju Puncak Buyer",
+          "daysUntilPeak": 129,
+          "productionPrompt": "Tutorial Langkah-demi-Langkah stock video for Mental Health & Mindful Living: person meditating peacefully at sunrise, journaling and herbal tea, calm mindful morning routine. smooth orbiting camera movement, 9:16 Vertikal aspect ratio, seamless loop, 4K ultra HD, smooth professional motion, vibrant commercial colours, high production value, no text, no watermark",
+          "seoTitle": "Tutorial Langkah-demi-Langkah Video for Mental Health & Mindful Living",
+          "keywords": [
+            "mental health",
+            "mindfulness",
+            "meditation",
+            "self care",
+            "stress relief",
+            "wellbeing",
+            "4k video",
+            "looping video",
+            "cinematic footage",
+            "stock video",
+            "motion background",
+            "tutorial langkah-demi-langkah",
+            "marketing campaign",
+            "presentation",
+            "website"
+          ],
+          "agentLogs": "Agen 01–05: Kesehatan Mental & Hidup Mindful · skor 65 · Low · 129 hari menuju puncak buyer."
+        },
+        {
+          "id": "x-20270101-04",
+          "title": "Kesehatan Mental & Hidup Mindful — Vektor Flat Vector",
+          "category": "Vector",
+          "formatType": "Flat Vector",
+          "visualStyle": "Layout Kartu Ucapan",
+          "platforms": {
+            "adobeStock": {
+              "score": 61,
+              "reason": "Desainer agensi butuh vektor Kesehatan Mental & Hidup Mindful yang mudah diedit untuk materi komersial."
+            },
+            "vecteezy": {
+              "score": 70,
+              "reason": "Desainer grafis memborong Flat Vector Kesehatan Mental & Hidup Mindful — format siap pakai untuk layout, branding, dan template."
+            },
+            "dreamstime": {
+              "score": 62,
+              "reason": "Media dan blog memakai vektor Kesehatan Mental & Hidup Mindful untuk ilustrasi artikel dan infografis."
+            }
+          },
+          "demandScore": 64,
+          "growthPercent": 10.4,
+          "competitionLevel": "Low",
+          "seasonalWindow": "129 Hari Menuju Puncak Buyer",
+          "daysUntilPeak": 129,
+          "productionPrompt": "Clean vector graphic for Mental Health & Mindful Living: person meditating peacefully at sunrise, journaling and herbal tea, calm mindful morning routine. Flat Vector, Layout Kartu Ucapan style, smooth bezier curves, editable vector paths, isolated on transparent background, print-ready, no text",
+          "seoTitle": "Flat Vector Vector for Mental Health & Mindful Living",
+          "keywords": [
+            "mental health",
+            "mindfulness",
+            "meditation",
+            "self care",
+            "stress relief",
+            "wellbeing",
+            "vector graphic",
+            "flat vector",
+            "scalable vector",
+            "printable",
+            "icon set",
+            "layout kartu ucapan",
+            "best seller",
+            "website",
+            "blog"
+          ],
+          "agentLogs": "Agen 01–05: Kesehatan Mental & Hidup Mindful · skor 64 · Low · 129 hari menuju puncak buyer."
+        },
+        {
+          "id": "x-20270101-03",
+          "title": "Kesehatan Mental & Hidup Mindful — Vektor Sticker Pack",
+          "category": "Vector",
+          "formatType": "Sticker Pack",
+          "visualStyle": "Badge & Sale",
+          "platforms": {
+            "adobeStock": {
+              "score": 56,
+              "reason": "Desainer agensi butuh vektor Kesehatan Mental & Hidup Mindful yang mudah diedit untuk materi komersial."
+            },
+            "vecteezy": {
+              "score": 69,
+              "reason": "Desainer grafis memborong Sticker Pack Kesehatan Mental & Hidup Mindful — format siap pakai untuk layout, branding, dan template."
+            },
+            "dreamstime": {
+              "score": 60,
+              "reason": "Media dan blog memakai vektor Kesehatan Mental & Hidup Mindful untuk ilustrasi artikel dan infografis."
+            }
+          },
+          "demandScore": 61,
+          "growthPercent": 3,
+          "competitionLevel": "Low",
+          "seasonalWindow": "129 Hari Menuju Puncak Buyer",
+          "daysUntilPeak": 129,
+          "productionPrompt": "Clean vector graphic for Mental Health & Mindful Living: person meditating peacefully at sunrise, journaling and herbal tea, calm mindful morning routine. Sticker Pack, Badge & Sale style, smooth bezier curves, editable vector paths, isolated on transparent background, print-ready, no text",
+          "seoTitle": "Sticker Pack Vector for Mental Health & Mindful Living",
+          "keywords": [
+            "mental health",
+            "mindfulness",
+            "meditation",
+            "self care",
+            "stress relief",
+            "wellbeing",
+            "vector graphic",
+            "flat vector",
+            "scalable vector",
+            "printable",
+            "icon set",
+            "sticker pack",
+            "badge & sale",
+            "seasonal",
+            "best seller"
+          ],
+          "agentLogs": "Agen 01–05: Kesehatan Mental & Hidup Mindful · skor 61 · Low · 129 hari menuju puncak buyer."
+        }
+      ]
+    },
     {
       "date": "2026-12-31",
       "dateLabel": "31 Desember 2026",
@@ -42396,1468 +43858,6 @@
             "design element"
           ],
           "agentLogs": "Agen 01–05: Kickoff Strategi Q1 & Produktivitas · skor 63 · Low · 12 hari menuju puncak buyer."
-        }
-      ]
-    },
-    {
-      "date": "2026-12-02",
-      "dateLabel": "2 Desember 2026",
-      "fullLabel": "Rabu, 2 Desember 2026",
-      "lastUpdated": "2026-12-02T12:46:32.158Z",
-      "dayOverDayGrowth": 7.1,
-      "peakWindow": "21:00–01:00 WIB",
-      "totalQueriesAnalyzed": 47668,
-      "confidence": 89,
-      "platformInsights": {
-        "adobeStock": {
-          "name": "Adobe Stock",
-          "topSearch": "chinese new year / imlek celebration musiman (natal, lebaran, imlek)",
-          "demandScore": 85,
-          "supplyGap": "Medium",
-          "insight": "Agensi iklan memborong aset Perayaan Imlek — kebutuhan copy space dan video 4K looping memuncak 66 hari lagi."
-        },
-        "vecteezy": {
-          "name": "Vecteezy",
-          "topSearch": "chinese new year / imlek celebration flat vector",
-          "demandScore": 86,
-          "supplyGap": "Medium",
-          "insight": "Desainer grafis memburu Perayaan Imlek dalam format flat vector, sticker pack, dan icon set siap pakai."
-        },
-        "dreamstime": {
-          "name": "Dreamstime",
-          "topSearch": "chinese new year / imlek celebration editorial",
-          "demandScore": 85,
-          "supplyGap": "Medium",
-          "insight": "Media dan blog musiman mencari visual Perayaan Imlek dengan latar bersih untuk artikel dan kampanye."
-        }
-      },
-      "agentLogs": [
-        "Agen 01 — Kurva Lead-Time: 36 event dievaluasi; 5 event masuk jendela H+45–H+95. Skor Gaussian puncak 65 hari — Perayaan Imlek memimpin (99/100), 66 hari lagi.",
-        "Agen 02 — Perilaku Buyer 3 Platform: Adobe 85/100 (agensi komersial), Vecteezy 86/100 (desainer grafis), Dreamstime 85/100 (editorial & blog musiman).",
-        "Agen 03 — Pemetaan Format: 30 ide dipetakan ketat — 8 Video, 8 Foto, 7 Ilustrasi, 7 Vector — tanpa format di luar taksonomi.",
-        "Agen 04 — Kompetisi & Jendela Produksi: 16 Low / 8 Medium / 6 High. Deadline upload ideal 3 Desember 2026 (sebelum puncak buyer).",
-        "Agen 05 — Sintesis Prompt & SEO: 30 prompt produksi + judul komersial + 15 keyword per ide selesai, diurutkan dari volume buyer tertinggi."
-      ],
-      "ideas": [
-        {
-          "id": "v-20261202-07",
-          "title": "Perayaan Imlek — Video Musiman (Natal, Lebaran, Imlek)",
-          "category": "Video",
-          "formatType": "Musiman (Natal, Lebaran, Imlek)",
-          "visualStyle": "Musiman (Natal, Lebaran, Imlek)",
-          "videoMeta": {
-            "aspectRatio": "16:9 Horizontal",
-            "cameraMovement": "Zoom in",
-            "loopType": "Klip Biasa"
-          },
-          "platforms": {
-            "adobeStock": {
-              "score": 99,
-              "reason": "Agensi iklan memborong video 4K looping untuk kampanye Perayaan Imlek — butuh copy space dan motion sinematik."
-            },
-            "vecteezy": {
-              "score": 95,
-              "reason": "Kreator konten memakai footage Perayaan Imlek untuk template video dan proyek motion cepat."
-            },
-            "dreamstime": {
-              "score": 98,
-              "reason": "Media editorial memakai footage Perayaan Imlek untuk liputan dan konten musiman."
-            }
-          },
-          "demandScore": 99,
-          "growthPercent": -5.3,
-          "competitionLevel": "High",
-          "seasonalWindow": "66 Hari Menuju Puncak Buyer",
-          "daysUntilPeak": 66,
-          "productionPrompt": "Musiman (Natal, Lebaran, Imlek) stock video for Chinese New Year / Imlek Celebration: red lanterns, golden fire goat mascot, hongbao envelopes, plum blossoms and festive Chinese New Year street decorations. slow zoom in camera movement, 16:9 Horizontal aspect ratio, standard clip, 4K ultra HD, smooth professional motion, vibrant commercial colours, high production value, no text, no watermark",
-          "seoTitle": "Musiman (Natal, Lebaran, Imlek) Video for Chinese New Year / Imlek Celebration",
-          "keywords": [
-            "chinese new year",
-            "lunar new year",
-            "imlek",
-            "fire goat",
-            "red lantern",
-            "hongbao",
-            "4k video",
-            "looping video",
-            "cinematic footage",
-            "stock video",
-            "motion background",
-            "musiman",
-            "natal",
-            "lebaran",
-            "presentation"
-          ],
-          "agentLogs": "Agen 01–05: Perayaan Imlek · skor 99 · High · 66 hari menuju puncak buyer."
-        },
-        {
-          "id": "v-20261202-02",
-          "title": "FinTech & Perbankan Digital Q1 — Video Workspace & Produktivitas",
-          "category": "Video",
-          "formatType": "Workspace & Produktivitas",
-          "visualStyle": "Workspace & Produktivitas",
-          "videoMeta": {
-            "aspectRatio": "9:16 Vertikal",
-            "cameraMovement": "Orbit",
-            "loopType": "Looping Mulus"
-          },
-          "platforms": {
-            "adobeStock": {
-              "score": 99,
-              "reason": "Agensi iklan memborong video 4K looping untuk kampanye FinTech & Perbankan Digital Q1 — butuh copy space dan motion sinematik."
-            },
-            "vecteezy": {
-              "score": 99,
-              "reason": "Kreator konten memakai footage FinTech & Perbankan Digital Q1 untuk template video dan proyek motion cepat."
-            },
-            "dreamstime": {
-              "score": 98,
-              "reason": "Media editorial memakai footage FinTech & Perbankan Digital Q1 untuk liputan dan konten musiman."
-            }
-          },
-          "demandScore": 98,
-          "growthPercent": 9.6,
-          "competitionLevel": "High",
-          "seasonalWindow": "80 Hari Menuju Puncak Buyer",
-          "daysUntilPeak": 80,
-          "productionPrompt": "Workspace & Produktivitas stock video for Q1 FinTech & Digital Banking: person paying with smartphone, digital wallet and contactless payment terminal, modern fintech app interface. smooth orbiting camera movement, 9:16 Vertikal aspect ratio, seamless loop, 4K ultra HD, smooth professional motion, vibrant commercial colours, high production value, no text, no watermark",
-          "seoTitle": "Workspace & Produktivitas Video for Q1 FinTech & Digital Banking",
-          "keywords": [
-            "fintech",
-            "digital banking",
-            "mobile payment",
-            "digital wallet",
-            "contactless",
-            "online finance",
-            "4k video",
-            "looping video",
-            "cinematic footage",
-            "stock video",
-            "motion background",
-            "workspace & produktivitas",
-            "best seller",
-            "festive",
-            "premium"
-          ],
-          "agentLogs": "Agen 01–05: FinTech & Perbankan Digital Q1 · skor 98 · High · 80 hari menuju puncak buyer."
-        },
-        {
-          "id": "i-20261202-07",
-          "title": "FinTech & Perbankan Digital Q1 — Ilustrasi Modern Flat 2.0 (Soft Gradient)",
-          "category": "Ilustrasi",
-          "formatType": "Ilustrasi Full Layar",
-          "visualStyle": "Modern Flat 2.0 (Soft Gradient)",
-          "platforms": {
-            "adobeStock": {
-              "score": 94,
-              "reason": "Brand mencari ilustrasi FinTech & Perbankan Digital Q1 yang fleksibel untuk materi kampanye dan media sosial."
-            },
-            "vecteezy": {
-              "score": 99,
-              "reason": "Desainer grafis memborong ilustrasi FinTech & Perbankan Digital Q1 untuk layout, poster, dan media sosial."
-            },
-            "dreamstime": {
-              "score": 96,
-              "reason": "Blog dan media editorial memakai ilustrasi FinTech & Perbankan Digital Q1 untuk artikel musiman."
-            }
-          },
-          "demandScore": 98,
-          "growthPercent": -4.1,
-          "competitionLevel": "High",
-          "seasonalWindow": "80 Hari Menuju Puncak Buyer",
-          "daysUntilPeak": 80,
-          "productionPrompt": "Flat vector illustration for Q1 FinTech & Digital Banking: person paying with smartphone, digital wallet and contactless payment terminal, modern fintech app interface. Ilustrasi Full Layar, Modern Flat 2.0 (Soft Gradient) style, clean vector paths, bold outlines, limited matte palette, isolated on transparent background, scalable, no text",
-          "seoTitle": "Modern Flat 2.0 (Soft Gradient) Illustration for Q1 FinTech & Digital Banking",
-          "keywords": [
-            "fintech",
-            "digital banking",
-            "mobile payment",
-            "digital wallet",
-            "contactless",
-            "online finance",
-            "illustration",
-            "vector illustration",
-            "isolated illustration",
-            "flat design",
-            "graphic design",
-            "ilustrasi full layar",
-            "modern flat 2.0",
-            "soft gradient",
-            "celebration"
-          ],
-          "agentLogs": "Agen 01–05: FinTech & Perbankan Digital Q1 · skor 98 · High · 80 hari menuju puncak buyer."
-        },
-        {
-          "id": "x-20261202-05",
-          "title": "Perayaan Imlek — Vektor Flat Vector",
-          "category": "Vector",
-          "formatType": "Flat Vector",
-          "visualStyle": "Minimalis Tradisional",
-          "platforms": {
-            "adobeStock": {
-              "score": 94,
-              "reason": "Desainer agensi butuh vektor Perayaan Imlek yang mudah diedit untuk materi komersial."
-            },
-            "vecteezy": {
-              "score": 99,
-              "reason": "Desainer grafis memborong Flat Vector Perayaan Imlek — format siap pakai untuk layout, branding, dan template."
-            },
-            "dreamstime": {
-              "score": 98,
-              "reason": "Media dan blog memakai vektor Perayaan Imlek untuk ilustrasi artikel dan infografis."
-            }
-          },
-          "demandScore": 98,
-          "growthPercent": 2.8,
-          "competitionLevel": "High",
-          "seasonalWindow": "66 Hari Menuju Puncak Buyer",
-          "daysUntilPeak": 66,
-          "productionPrompt": "Clean vector graphic for Chinese New Year / Imlek Celebration: red lanterns, golden fire goat mascot, hongbao envelopes, plum blossoms and festive Chinese New Year street decorations. Flat Vector, Minimalis Tradisional style, smooth bezier curves, editable vector paths, isolated on transparent background, print-ready, no text",
-          "seoTitle": "Flat Vector Vector for Chinese New Year / Imlek Celebration",
-          "keywords": [
-            "chinese new year",
-            "lunar new year",
-            "imlek",
-            "fire goat",
-            "red lantern",
-            "hongbao",
-            "vector graphic",
-            "flat vector",
-            "scalable vector",
-            "printable",
-            "icon set",
-            "minimalis tradisional",
-            "banner",
-            "advertising",
-            "template"
-          ],
-          "agentLogs": "Agen 01–05: Perayaan Imlek · skor 98 · High · 66 hari menuju puncak buyer."
-        },
-        {
-          "id": "f-20261202-03",
-          "title": "FinTech & Perbankan Digital Q1 — Foto Product Clean Mockup",
-          "category": "Foto",
-          "formatType": "Scene Penuh",
-          "visualStyle": "Product Clean Mockup",
-          "platforms": {
-            "adobeStock": {
-              "score": 98,
-              "reason": "Agensi dan brand mencari foto autentik FinTech & Perbankan Digital Q1 untuk materi iklan dan kampanye."
-            },
-            "vecteezy": {
-              "score": 99,
-              "reason": "Desainer grafis memakai foto FinTech & Perbankan Digital Q1 sebagai elemen pendukung layout dan mockup."
-            },
-            "dreamstime": {
-              "score": 99,
-              "reason": "Media dan blog musiman mencari foto FinTech & Perbankan Digital Q1 dengan latar bersih dan subjek jelas."
-            }
-          },
-          "demandScore": 97,
-          "growthPercent": 1.6,
-          "competitionLevel": "High",
-          "seasonalWindow": "80 Hari Menuju Puncak Buyer",
-          "daysUntilPeak": 80,
-          "productionPrompt": "Professional stock photo for Q1 FinTech & Digital Banking: person paying with smartphone, digital wallet and contactless payment terminal, modern fintech app interface. Scene Penuh composition, Product Clean Mockup style, shot on 50mm lens, natural lighting, sharp focus, high resolution, commercial photography, no text, no watermark",
-          "seoTitle": "Product Clean Mockup Photo for Q1 FinTech & Digital Banking",
-          "keywords": [
-            "fintech",
-            "digital banking",
-            "mobile payment",
-            "digital wallet",
-            "contactless",
-            "online finance",
-            "stock photo",
-            "high resolution photo",
-            "authentic photography",
-            "lifestyle",
-            "copy space",
-            "scene penuh",
-            "product clean mockup",
-            "banner",
-            "poster"
-          ],
-          "agentLogs": "Agen 01–05: FinTech & Perbankan Digital Q1 · skor 97 · High · 80 hari menuju puncak buyer."
-        },
-        {
-          "id": "x-20261202-03",
-          "title": "Ramadan Kareem & Gaya Hidup Sahur/Buka Puasa — Vektor Sticker Pack",
-          "category": "Vector",
-          "formatType": "Sticker Pack",
-          "visualStyle": "Layout Kartu Ucapan",
-          "platforms": {
-            "adobeStock": {
-              "score": 88,
-              "reason": "Desainer agensi butuh vektor Ramadan Kareem & Gaya Hidup Sahur/Buka Puasa yang mudah diedit untuk materi komersial."
-            },
-            "vecteezy": {
-              "score": 99,
-              "reason": "Desainer grafis memborong Sticker Pack Ramadan Kareem & Gaya Hidup Sahur/Buka Puasa — format siap pakai untuk layout, branding, dan template."
-            },
-            "dreamstime": {
-              "score": 95,
-              "reason": "Media dan blog memakai vektor Ramadan Kareem & Gaya Hidup Sahur/Buka Puasa untuk ilustrasi artikel dan infografis."
-            }
-          },
-          "demandScore": 94,
-          "growthPercent": 7.7,
-          "competitionLevel": "High",
-          "seasonalWindow": "93 Hari Menuju Puncak Buyer",
-          "daysUntilPeak": 93,
-          "productionPrompt": "Clean vector graphic for Ramadan Kareem & Sahur/Iftar Lifestyle: family breaking fast together at iftar, dates, lanterns and mosque silhouette at dusk, warm Ramadan atmosphere. Sticker Pack, Layout Kartu Ucapan style, smooth bezier curves, editable vector paths, isolated on transparent background, print-ready, no text",
-          "seoTitle": "Sticker Pack Vector for Ramadan Kareem & Sahur/Iftar Lifestyle",
-          "keywords": [
-            "ramadan",
-            "iftar",
-            "sahur",
-            "ramadan lantern",
-            "muslim family",
-            "islamic",
-            "vector graphic",
-            "flat vector",
-            "scalable vector",
-            "printable",
-            "icon set",
-            "sticker pack",
-            "layout kartu ucapan",
-            "social media",
-            "poster"
-          ],
-          "agentLogs": "Agen 01–05: Ramadan Kareem & Gaya Hidup Sahur/Buka Puasa · skor 94 · High · 93 hari menuju puncak buyer."
-        },
-        {
-          "id": "v-20261202-05",
-          "title": "Ramadan Kareem & Gaya Hidup Sahur/Buka Puasa — Video Slow Motion Makro",
-          "category": "Video",
-          "formatType": "Slow Motion Makro",
-          "visualStyle": "Slow Motion Makro",
-          "videoMeta": {
-            "aspectRatio": "16:9 Horizontal",
-            "cameraMovement": "Zoom in",
-            "loopType": "Klip Biasa"
-          },
-          "platforms": {
-            "adobeStock": {
-              "score": 99,
-              "reason": "Agensi iklan memborong video 4K looping untuk kampanye Ramadan Kareem & Gaya Hidup Sahur/Buka Puasa — butuh copy space dan motion sinematik."
-            },
-            "vecteezy": {
-              "score": 88,
-              "reason": "Kreator konten memakai footage Ramadan Kareem & Gaya Hidup Sahur/Buka Puasa untuk template video dan proyek motion cepat."
-            },
-            "dreamstime": {
-              "score": 93,
-              "reason": "Media editorial memakai footage Ramadan Kareem & Gaya Hidup Sahur/Buka Puasa untuk liputan dan konten musiman."
-            }
-          },
-          "demandScore": 93,
-          "growthPercent": -3.6,
-          "competitionLevel": "Medium",
-          "seasonalWindow": "93 Hari Menuju Puncak Buyer",
-          "daysUntilPeak": 93,
-          "productionPrompt": "Slow Motion Makro stock video for Ramadan Kareem & Sahur/Iftar Lifestyle: family breaking fast together at iftar, dates, lanterns and mosque silhouette at dusk, warm Ramadan atmosphere. slow zoom in camera movement, 16:9 Horizontal aspect ratio, standard clip, 4K ultra HD, smooth professional motion, vibrant commercial colours, high production value, no text, no watermark",
-          "seoTitle": "Slow Motion Makro Video for Ramadan Kareem & Sahur/Iftar Lifestyle",
-          "keywords": [
-            "ramadan",
-            "iftar",
-            "sahur",
-            "ramadan lantern",
-            "muslim family",
-            "islamic",
-            "4k video",
-            "looping video",
-            "cinematic footage",
-            "stock video",
-            "motion background",
-            "slow motion makro",
-            "seasonal",
-            "festive",
-            "commercial use"
-          ],
-          "agentLogs": "Agen 01–05: Ramadan Kareem & Gaya Hidup Sahur/Buka Puasa · skor 93 · Medium · 93 hari menuju puncak buyer."
-        },
-        {
-          "id": "i-20261202-01",
-          "title": "FinTech & Perbankan Digital Q1 — Ilustrasi Cyber-UI Dark Neon",
-          "category": "Ilustrasi",
-          "formatType": "Isolated Background",
-          "visualStyle": "Cyber-UI Dark Neon",
-          "platforms": {
-            "adobeStock": {
-              "score": 89,
-              "reason": "Brand mencari ilustrasi FinTech & Perbankan Digital Q1 yang fleksibel untuk materi kampanye dan media sosial."
-            },
-            "vecteezy": {
-              "score": 98,
-              "reason": "Desainer grafis memborong ilustrasi FinTech & Perbankan Digital Q1 untuk layout, poster, dan media sosial."
-            },
-            "dreamstime": {
-              "score": 96,
-              "reason": "Blog dan media editorial memakai ilustrasi FinTech & Perbankan Digital Q1 untuk artikel musiman."
-            }
-          },
-          "demandScore": 93,
-          "growthPercent": 16.7,
-          "competitionLevel": "Medium",
-          "seasonalWindow": "80 Hari Menuju Puncak Buyer",
-          "daysUntilPeak": 80,
-          "productionPrompt": "Flat vector illustration for Q1 FinTech & Digital Banking: person paying with smartphone, digital wallet and contactless payment terminal, modern fintech app interface. Isolated Background, Cyber-UI Dark Neon style, clean vector paths, bold outlines, limited matte palette, isolated on transparent background, scalable, no text",
-          "seoTitle": "Cyber-UI Dark Neon Illustration for Q1 FinTech & Digital Banking",
-          "keywords": [
-            "fintech",
-            "digital banking",
-            "mobile payment",
-            "digital wallet",
-            "contactless",
-            "online finance",
-            "illustration",
-            "vector illustration",
-            "isolated illustration",
-            "flat design",
-            "graphic design",
-            "isolated background",
-            "cyber-ui dark neon",
-            "marketing campaign",
-            "editorial"
-          ],
-          "agentLogs": "Agen 01–05: FinTech & Perbankan Digital Q1 · skor 93 · Medium · 80 hari menuju puncak buyer."
-        },
-        {
-          "id": "x-20261202-07",
-          "title": "FinTech & Perbankan Digital Q1 — Vektor Sticker Pack",
-          "category": "Vector",
-          "formatType": "Sticker Pack",
-          "visualStyle": "Siluet",
-          "platforms": {
-            "adobeStock": {
-              "score": 92,
-              "reason": "Desainer agensi butuh vektor FinTech & Perbankan Digital Q1 yang mudah diedit untuk materi komersial."
-            },
-            "vecteezy": {
-              "score": 99,
-              "reason": "Desainer grafis memborong Sticker Pack FinTech & Perbankan Digital Q1 — format siap pakai untuk layout, branding, dan template."
-            },
-            "dreamstime": {
-              "score": 91,
-              "reason": "Media dan blog memakai vektor FinTech & Perbankan Digital Q1 untuk ilustrasi artikel dan infografis."
-            }
-          },
-          "demandScore": 93,
-          "growthPercent": 0.6,
-          "competitionLevel": "Medium",
-          "seasonalWindow": "80 Hari Menuju Puncak Buyer",
-          "daysUntilPeak": 80,
-          "productionPrompt": "Clean vector graphic for Q1 FinTech & Digital Banking: person paying with smartphone, digital wallet and contactless payment terminal, modern fintech app interface. Sticker Pack, Siluet style, smooth bezier curves, editable vector paths, isolated on transparent background, print-ready, no text",
-          "seoTitle": "Sticker Pack Vector for Q1 FinTech & Digital Banking",
-          "keywords": [
-            "fintech",
-            "digital banking",
-            "mobile payment",
-            "digital wallet",
-            "contactless",
-            "online finance",
-            "vector graphic",
-            "flat vector",
-            "scalable vector",
-            "printable",
-            "icon set",
-            "sticker pack",
-            "siluet",
-            "advertising",
-            "presentation"
-          ],
-          "agentLogs": "Agen 01–05: FinTech & Perbankan Digital Q1 · skor 93 · Medium · 80 hari menuju puncak buyer."
-        },
-        {
-          "id": "x-20261202-01",
-          "title": "Hari Perempuan & Kepemimpinan Wanita — Vektor Flat Vector",
-          "category": "Vector",
-          "formatType": "Flat Vector",
-          "visualStyle": "Modern Flat 2.0 (Soft Gradient)",
-          "platforms": {
-            "adobeStock": {
-              "score": 92,
-              "reason": "Desainer agensi butuh vektor Hari Perempuan & Kepemimpinan Wanita yang mudah diedit untuk materi komersial."
-            },
-            "vecteezy": {
-              "score": 99,
-              "reason": "Desainer grafis memborong Flat Vector Hari Perempuan & Kepemimpinan Wanita — format siap pakai untuk layout, branding, dan template."
-            },
-            "dreamstime": {
-              "score": 93,
-              "reason": "Media dan blog memakai vektor Hari Perempuan & Kepemimpinan Wanita untuk ilustrasi artikel dan infografis."
-            }
-          },
-          "demandScore": 92,
-          "growthPercent": 3.8,
-          "competitionLevel": "Medium",
-          "seasonalWindow": "96 Hari Menuju Puncak Buyer",
-          "daysUntilPeak": 96,
-          "productionPrompt": "Clean vector graphic for International Women's Day & Female Leadership: confident businesswoman leading a meeting, diverse women professionals collaborating in a modern office. Flat Vector, Modern Flat 2.0 (Soft Gradient) style, smooth bezier curves, editable vector paths, isolated on transparent background, print-ready, no text",
-          "seoTitle": "Flat Vector Vector for International Women's Day & Female Leadership",
-          "keywords": [
-            "international womens day",
-            "female leadership",
-            "businesswoman",
-            "women empowerment",
-            "girl power",
-            "diversity",
-            "vector graphic",
-            "flat vector",
-            "scalable vector",
-            "printable",
-            "icon set",
-            "modern flat 2.0",
-            "soft gradient",
-            "website",
-            "banner"
-          ],
-          "agentLogs": "Agen 01–05: Hari Perempuan & Kepemimpinan Wanita · skor 92 · Medium · 96 hari menuju puncak buyer."
-        },
-        {
-          "id": "f-20261202-07",
-          "title": "Resolusi Fitness & Wellness Musim Dingin — Foto High-Key Bright Airy",
-          "category": "Foto",
-          "formatType": "Subjek Isolasi (BG polos)",
-          "visualStyle": "High-Key Bright Airy",
-          "platforms": {
-            "adobeStock": {
-              "score": 93,
-              "reason": "Agensi dan brand mencari foto autentik Resolusi Fitness & Wellness Musim Dingin untuk materi iklan dan kampanye."
-            },
-            "vecteezy": {
-              "score": 89,
-              "reason": "Desainer grafis memakai foto Resolusi Fitness & Wellness Musim Dingin sebagai elemen pendukung layout dan mockup."
-            },
-            "dreamstime": {
-              "score": 88,
-              "reason": "Media dan blog musiman mencari foto Resolusi Fitness & Wellness Musim Dingin dengan latar bersih dan subjek jelas."
-            }
-          },
-          "demandScore": 90,
-          "growthPercent": 7.3,
-          "competitionLevel": "Medium",
-          "seasonalWindow": "39 Hari Menuju Puncak Buyer",
-          "daysUntilPeak": 39,
-          "productionPrompt": "Professional stock photo for Winter Wellness & Fitness Resolution: person doing morning yoga and winter workout, healthy breakfast and fitness tracker, cozy bright home. Subjek Isolasi (BG polos) composition, High-Key Bright Airy style, shot on 50mm lens, natural lighting, sharp focus, high resolution, commercial photography, no text, no watermark",
-          "seoTitle": "High-Key Bright Airy Photo for Winter Wellness & Fitness Resolution",
-          "keywords": [
-            "fitness resolution",
-            "winter wellness",
-            "morning yoga",
-            "healthy lifestyle",
-            "workout",
-            "new year fitness",
-            "stock photo",
-            "high resolution photo",
-            "authentic photography",
-            "lifestyle",
-            "copy space",
-            "subjek isolasi",
-            "bg polos",
-            "high-key bright airy",
-            "advertising"
-          ],
-          "agentLogs": "Agen 01–05: Resolusi Fitness & Wellness Musim Dingin · skor 90 · Medium · 39 hari menuju puncak buyer."
-        },
-        {
-          "id": "i-20261202-05",
-          "title": "Resolusi Fitness & Wellness Musim Dingin — Ilustrasi Hand-drawn Doodle",
-          "category": "Ilustrasi",
-          "formatType": "Ilustrasi Full Layar",
-          "visualStyle": "Hand-drawn Doodle",
-          "platforms": {
-            "adobeStock": {
-              "score": 87,
-              "reason": "Brand mencari ilustrasi Resolusi Fitness & Wellness Musim Dingin yang fleksibel untuk materi kampanye dan media sosial."
-            },
-            "vecteezy": {
-              "score": 91,
-              "reason": "Desainer grafis memborong ilustrasi Resolusi Fitness & Wellness Musim Dingin untuk layout, poster, dan media sosial."
-            },
-            "dreamstime": {
-              "score": 90,
-              "reason": "Blog dan media editorial memakai ilustrasi Resolusi Fitness & Wellness Musim Dingin untuk artikel musiman."
-            }
-          },
-          "demandScore": 90,
-          "growthPercent": 0.5,
-          "competitionLevel": "Medium",
-          "seasonalWindow": "39 Hari Menuju Puncak Buyer",
-          "daysUntilPeak": 39,
-          "productionPrompt": "Flat vector illustration for Winter Wellness & Fitness Resolution: person doing morning yoga and winter workout, healthy breakfast and fitness tracker, cozy bright home. Ilustrasi Full Layar, Hand-drawn Doodle style, clean vector paths, bold outlines, limited matte palette, isolated on transparent background, scalable, no text",
-          "seoTitle": "Hand-drawn Doodle Illustration for Winter Wellness & Fitness Resolution",
-          "keywords": [
-            "fitness resolution",
-            "winter wellness",
-            "morning yoga",
-            "healthy lifestyle",
-            "workout",
-            "new year fitness",
-            "illustration",
-            "vector illustration",
-            "isolated illustration",
-            "flat design",
-            "graphic design",
-            "ilustrasi full layar",
-            "hand-drawn doodle",
-            "template",
-            "design element"
-          ],
-          "agentLogs": "Agen 01–05: Resolusi Fitness & Wellness Musim Dingin · skor 90 · Medium · 39 hari menuju puncak buyer."
-        },
-        {
-          "id": "f-20261202-04",
-          "title": "Hari Perempuan & Kepemimpinan Wanita — Foto Product Clean Mockup",
-          "category": "Foto",
-          "formatType": "Scene Penuh",
-          "visualStyle": "Product Clean Mockup",
-          "platforms": {
-            "adobeStock": {
-              "score": 91,
-              "reason": "Agensi dan brand mencari foto autentik Hari Perempuan & Kepemimpinan Wanita untuk materi iklan dan kampanye."
-            },
-            "vecteezy": {
-              "score": 84,
-              "reason": "Desainer grafis memakai foto Hari Perempuan & Kepemimpinan Wanita sebagai elemen pendukung layout dan mockup."
-            },
-            "dreamstime": {
-              "score": 90,
-              "reason": "Media dan blog musiman mencari foto Hari Perempuan & Kepemimpinan Wanita dengan latar bersih dan subjek jelas."
-            }
-          },
-          "demandScore": 89,
-          "growthPercent": 17,
-          "competitionLevel": "Medium",
-          "seasonalWindow": "96 Hari Menuju Puncak Buyer",
-          "daysUntilPeak": 96,
-          "productionPrompt": "Professional stock photo for International Women's Day & Female Leadership: confident businesswoman leading a meeting, diverse women professionals collaborating in a modern office. Scene Penuh composition, Product Clean Mockup style, shot on 50mm lens, natural lighting, sharp focus, high resolution, commercial photography, no text, no watermark",
-          "seoTitle": "Product Clean Mockup Photo for International Women's Day & Female Leadership",
-          "keywords": [
-            "international womens day",
-            "female leadership",
-            "businesswoman",
-            "women empowerment",
-            "girl power",
-            "diversity",
-            "stock photo",
-            "high resolution photo",
-            "authentic photography",
-            "lifestyle",
-            "copy space",
-            "scene penuh",
-            "product clean mockup",
-            "editorial",
-            "best seller"
-          ],
-          "agentLogs": "Agen 01–05: Hari Perempuan & Kepemimpinan Wanita · skor 89 · Medium · 96 hari menuju puncak buyer."
-        },
-        {
-          "id": "i-20261202-02",
-          "title": "Ramadan Kareem & Gaya Hidup Sahur/Buka Puasa — Ilustrasi Batik Motif Nusantara",
-          "category": "Ilustrasi",
-          "formatType": "Ilustrasi Full Layar",
-          "visualStyle": "Batik Motif Nusantara",
-          "platforms": {
-            "adobeStock": {
-              "score": 88,
-              "reason": "Brand mencari ilustrasi Ramadan Kareem & Gaya Hidup Sahur/Buka Puasa yang fleksibel untuk materi kampanye dan media sosial."
-            },
-            "vecteezy": {
-              "score": 94,
-              "reason": "Desainer grafis memborong ilustrasi Ramadan Kareem & Gaya Hidup Sahur/Buka Puasa untuk layout, poster, dan media sosial."
-            },
-            "dreamstime": {
-              "score": 94,
-              "reason": "Blog dan media editorial memakai ilustrasi Ramadan Kareem & Gaya Hidup Sahur/Buka Puasa untuk artikel musiman."
-            }
-          },
-          "demandScore": 89,
-          "growthPercent": 6.5,
-          "competitionLevel": "Medium",
-          "seasonalWindow": "93 Hari Menuju Puncak Buyer",
-          "daysUntilPeak": 93,
-          "productionPrompt": "Flat vector illustration for Ramadan Kareem & Sahur/Iftar Lifestyle: family breaking fast together at iftar, dates, lanterns and mosque silhouette at dusk, warm Ramadan atmosphere. Ilustrasi Full Layar, Batik Motif Nusantara style, clean vector paths, bold outlines, limited matte palette, isolated on transparent background, scalable, no text",
-          "seoTitle": "Batik Motif Nusantara Illustration for Ramadan Kareem & Sahur/Iftar Lifestyle",
-          "keywords": [
-            "ramadan",
-            "iftar",
-            "sahur",
-            "ramadan lantern",
-            "muslim family",
-            "islamic",
-            "illustration",
-            "vector illustration",
-            "isolated illustration",
-            "flat design",
-            "graphic design",
-            "ilustrasi full layar",
-            "batik motif nusantara",
-            "social media",
-            "advertising"
-          ],
-          "agentLogs": "Agen 01–05: Ramadan Kareem & Gaya Hidup Sahur/Buka Puasa · skor 89 · Medium · 93 hari menuju puncak buyer."
-        },
-        {
-          "id": "x-20261202-06",
-          "title": "Kickoff Korporat & Laporan Tahunan — Vektor Flat Vector",
-          "category": "Vector",
-          "formatType": "Flat Vector",
-          "visualStyle": "Layout Kartu Ucapan",
-          "platforms": {
-            "adobeStock": {
-              "score": 84,
-              "reason": "Desainer agensi butuh vektor Kickoff Korporat & Laporan Tahunan yang mudah diedit untuk materi komersial."
-            },
-            "vecteezy": {
-              "score": 87,
-              "reason": "Desainer grafis memborong Flat Vector Kickoff Korporat & Laporan Tahunan — format siap pakai untuk layout, branding, dan template."
-            },
-            "dreamstime": {
-              "score": 81,
-              "reason": "Media dan blog memakai vektor Kickoff Korporat & Laporan Tahunan untuk ilustrasi artikel dan infografis."
-            }
-          },
-          "demandScore": 84,
-          "growthPercent": 4.6,
-          "competitionLevel": "Low",
-          "seasonalWindow": "34 Hari Menuju Puncak Buyer",
-          "daysUntilPeak": 34,
-          "productionPrompt": "Clean vector graphic for New Year Corporate Kickoff & Annual Report: modern corporate team celebrating new year goals, annual report documents, charts and confetti in a bright office. Flat Vector, Layout Kartu Ucapan style, smooth bezier curves, editable vector paths, isolated on transparent background, print-ready, no text",
-          "seoTitle": "Flat Vector Vector for New Year Corporate Kickoff & Annual Report",
-          "keywords": [
-            "corporate kickoff",
-            "annual report",
-            "new year business",
-            "office team",
-            "business goals",
-            "yearly planning",
-            "vector graphic",
-            "flat vector",
-            "scalable vector",
-            "printable",
-            "icon set",
-            "layout kartu ucapan",
-            "marketing campaign",
-            "background",
-            "seasonal"
-          ],
-          "agentLogs": "Agen 01–05: Kickoff Korporat & Laporan Tahunan · skor 84 · Low · 34 hari menuju puncak buyer."
-        },
-        {
-          "id": "v-20261202-08",
-          "title": "Kickoff Korporat & Laporan Tahunan — Video Slow Motion Makro",
-          "category": "Video",
-          "formatType": "Slow Motion Makro",
-          "visualStyle": "Slow Motion Makro",
-          "videoMeta": {
-            "aspectRatio": "16:9 Horizontal",
-            "cameraMovement": "Zoom in",
-            "loopType": "Klip Biasa"
-          },
-          "platforms": {
-            "adobeStock": {
-              "score": 85,
-              "reason": "Agensi iklan memborong video 4K looping untuk kampanye Kickoff Korporat & Laporan Tahunan — butuh copy space dan motion sinematik."
-            },
-            "vecteezy": {
-              "score": 78,
-              "reason": "Kreator konten memakai footage Kickoff Korporat & Laporan Tahunan untuk template video dan proyek motion cepat."
-            },
-            "dreamstime": {
-              "score": 79,
-              "reason": "Media editorial memakai footage Kickoff Korporat & Laporan Tahunan untuk liputan dan konten musiman."
-            }
-          },
-          "demandScore": 83,
-          "growthPercent": 5.7,
-          "competitionLevel": "Low",
-          "seasonalWindow": "34 Hari Menuju Puncak Buyer",
-          "daysUntilPeak": 34,
-          "productionPrompt": "Slow Motion Makro stock video for New Year Corporate Kickoff & Annual Report: modern corporate team celebrating new year goals, annual report documents, charts and confetti in a bright office. slow zoom in camera movement, 16:9 Horizontal aspect ratio, standard clip, 4K ultra HD, smooth professional motion, vibrant commercial colours, high production value, no text, no watermark",
-          "seoTitle": "Slow Motion Makro Video for New Year Corporate Kickoff & Annual Report",
-          "keywords": [
-            "corporate kickoff",
-            "annual report",
-            "new year business",
-            "office team",
-            "business goals",
-            "yearly planning",
-            "4k video",
-            "looping video",
-            "cinematic footage",
-            "stock video",
-            "motion background",
-            "slow motion makro",
-            "social media",
-            "seasonal",
-            "template"
-          ],
-          "agentLogs": "Agen 01–05: Kickoff Korporat & Laporan Tahunan · skor 83 · Low · 34 hari menuju puncak buyer."
-        },
-        {
-          "id": "f-20261202-06",
-          "title": "Pembaruan Musim Semi & Ramah Lingkungan — Foto Lifestyle Candid",
-          "category": "Foto",
-          "formatType": "Copy Space",
-          "visualStyle": "Lifestyle Candid",
-          "platforms": {
-            "adobeStock": {
-              "score": 87,
-              "reason": "Agensi dan brand mencari foto autentik Pembaruan Musim Semi & Ramah Lingkungan untuk materi iklan dan kampanye."
-            },
-            "vecteezy": {
-              "score": 83,
-              "reason": "Desainer grafis memakai foto Pembaruan Musim Semi & Ramah Lingkungan sebagai elemen pendukung layout dan mockup."
-            },
-            "dreamstime": {
-              "score": 83,
-              "reason": "Media dan blog musiman mencari foto Pembaruan Musim Semi & Ramah Lingkungan dengan latar bersih dan subjek jelas."
-            }
-          },
-          "demandScore": 83,
-          "growthPercent": 13.8,
-          "competitionLevel": "Low",
-          "seasonalWindow": "108 Hari Menuju Puncak Buyer",
-          "daysUntilPeak": 108,
-          "productionPrompt": "Professional stock photo for Spring Renewal & Eco-Friendly: fresh green sprouts, hands planting a seedling, eco-friendly reusable products and spring blossoms. Copy Space composition, Lifestyle Candid style, shot on 50mm lens, natural lighting, sharp focus, high resolution, commercial photography, no text, no watermark",
-          "seoTitle": "Lifestyle Candid Photo for Spring Renewal & Eco-Friendly",
-          "keywords": [
-            "spring renewal",
-            "eco friendly",
-            "sustainability",
-            "green living",
-            "planting",
-            "recycling",
-            "stock photo",
-            "high resolution photo",
-            "authentic photography",
-            "lifestyle",
-            "copy space",
-            "lifestyle candid",
-            "presentation",
-            "best seller",
-            "website"
-          ],
-          "agentLogs": "Agen 01–05: Pembaruan Musim Semi & Ramah Lingkungan · skor 83 · Low · 108 hari menuju puncak buyer."
-        },
-        {
-          "id": "f-20261202-01",
-          "title": "Pembaruan Musim Semi & Ramah Lingkungan — Foto Moody Low-Key",
-          "category": "Foto",
-          "formatType": "Subjek Isolasi (BG polos)",
-          "visualStyle": "Moody Low-Key",
-          "platforms": {
-            "adobeStock": {
-              "score": 87,
-              "reason": "Agensi dan brand mencari foto autentik Pembaruan Musim Semi & Ramah Lingkungan untuk materi iklan dan kampanye."
-            },
-            "vecteezy": {
-              "score": 78,
-              "reason": "Desainer grafis memakai foto Pembaruan Musim Semi & Ramah Lingkungan sebagai elemen pendukung layout dan mockup."
-            },
-            "dreamstime": {
-              "score": 85,
-              "reason": "Media dan blog musiman mencari foto Pembaruan Musim Semi & Ramah Lingkungan dengan latar bersih dan subjek jelas."
-            }
-          },
-          "demandScore": 81,
-          "growthPercent": -0.6,
-          "competitionLevel": "Low",
-          "seasonalWindow": "108 Hari Menuju Puncak Buyer",
-          "daysUntilPeak": 108,
-          "productionPrompt": "Professional stock photo for Spring Renewal & Eco-Friendly: fresh green sprouts, hands planting a seedling, eco-friendly reusable products and spring blossoms. Subjek Isolasi (BG polos) composition, Moody Low-Key style, shot on 50mm lens, natural lighting, sharp focus, high resolution, commercial photography, no text, no watermark",
-          "seoTitle": "Moody Low-Key Photo for Spring Renewal & Eco-Friendly",
-          "keywords": [
-            "spring renewal",
-            "eco friendly",
-            "sustainability",
-            "green living",
-            "planting",
-            "recycling",
-            "stock photo",
-            "high resolution photo",
-            "authentic photography",
-            "lifestyle",
-            "copy space",
-            "subjek isolasi",
-            "bg polos",
-            "moody low-key",
-            "presentation"
-          ],
-          "agentLogs": "Agen 01–05: Pembaruan Musim Semi & Ramah Lingkungan · skor 81 · Low · 108 hari menuju puncak buyer."
-        },
-        {
-          "id": "f-20261202-05",
-          "title": "Pembaruan Musim Semi & Ramah Lingkungan — Foto Studio Putih Minimalis",
-          "category": "Foto",
-          "formatType": "Copy Space",
-          "visualStyle": "Studio Putih Minimalis",
-          "platforms": {
-            "adobeStock": {
-              "score": 82,
-              "reason": "Agensi dan brand mencari foto autentik Pembaruan Musim Semi & Ramah Lingkungan untuk materi iklan dan kampanye."
-            },
-            "vecteezy": {
-              "score": 82,
-              "reason": "Desainer grafis memakai foto Pembaruan Musim Semi & Ramah Lingkungan sebagai elemen pendukung layout dan mockup."
-            },
-            "dreamstime": {
-              "score": 83,
-              "reason": "Media dan blog musiman mencari foto Pembaruan Musim Semi & Ramah Lingkungan dengan latar bersih dan subjek jelas."
-            }
-          },
-          "demandScore": 81,
-          "growthPercent": 13.7,
-          "competitionLevel": "Low",
-          "seasonalWindow": "108 Hari Menuju Puncak Buyer",
-          "daysUntilPeak": 108,
-          "productionPrompt": "Professional stock photo for Spring Renewal & Eco-Friendly: fresh green sprouts, hands planting a seedling, eco-friendly reusable products and spring blossoms. Copy Space composition, Studio Putih Minimalis style, shot on 50mm lens, natural lighting, sharp focus, high resolution, commercial photography, no text, no watermark",
-          "seoTitle": "Studio Putih Minimalis Photo for Spring Renewal & Eco-Friendly",
-          "keywords": [
-            "spring renewal",
-            "eco friendly",
-            "sustainability",
-            "green living",
-            "planting",
-            "recycling",
-            "stock photo",
-            "high resolution photo",
-            "authentic photography",
-            "lifestyle",
-            "copy space",
-            "studio putih minimalis",
-            "presentation",
-            "poster",
-            "blog"
-          ],
-          "agentLogs": "Agen 01–05: Pembaruan Musim Semi & Ramah Lingkungan · skor 81 · Low · 108 hari menuju puncak buyer."
-        },
-        {
-          "id": "x-20261202-02",
-          "title": "Kickoff Korporat & Laporan Tahunan — Vektor Icon Set",
-          "category": "Vector",
-          "formatType": "Icon Set",
-          "visualStyle": "Background Gradient",
-          "platforms": {
-            "adobeStock": {
-              "score": 79,
-              "reason": "Desainer agensi butuh vektor Kickoff Korporat & Laporan Tahunan yang mudah diedit untuk materi komersial."
-            },
-            "vecteezy": {
-              "score": 88,
-              "reason": "Desainer grafis memborong Icon Set Kickoff Korporat & Laporan Tahunan — format siap pakai untuk layout, branding, dan template."
-            },
-            "dreamstime": {
-              "score": 78,
-              "reason": "Media dan blog memakai vektor Kickoff Korporat & Laporan Tahunan untuk ilustrasi artikel dan infografis."
-            }
-          },
-          "demandScore": 81,
-          "growthPercent": 8,
-          "competitionLevel": "Low",
-          "seasonalWindow": "34 Hari Menuju Puncak Buyer",
-          "daysUntilPeak": 34,
-          "productionPrompt": "Clean vector graphic for New Year Corporate Kickoff & Annual Report: modern corporate team celebrating new year goals, annual report documents, charts and confetti in a bright office. Icon Set, Background Gradient style, smooth bezier curves, editable vector paths, isolated on transparent background, print-ready, no text",
-          "seoTitle": "Icon Set Vector for New Year Corporate Kickoff & Annual Report",
-          "keywords": [
-            "corporate kickoff",
-            "annual report",
-            "new year business",
-            "office team",
-            "business goals",
-            "yearly planning",
-            "vector graphic",
-            "flat vector",
-            "scalable vector",
-            "printable",
-            "icon set",
-            "background gradient",
-            "design element",
-            "editorial",
-            "template"
-          ],
-          "agentLogs": "Agen 01–05: Kickoff Korporat & Laporan Tahunan · skor 81 · Low · 34 hari menuju puncak buyer."
-        },
-        {
-          "id": "f-20261202-02",
-          "title": "Hitung Mundur Tahun Baru & Kembang Api — Foto Studio Putih Minimalis",
-          "category": "Foto",
-          "formatType": "Copy Space",
-          "visualStyle": "Studio Putih Minimalis",
-          "platforms": {
-            "adobeStock": {
-              "score": 79,
-              "reason": "Agensi dan brand mencari foto autentik Hitung Mundur Tahun Baru & Kembang Api untuk materi iklan dan kampanye."
-            },
-            "vecteezy": {
-              "score": 82,
-              "reason": "Desainer grafis memakai foto Hitung Mundur Tahun Baru & Kembang Api sebagai elemen pendukung layout dan mockup."
-            },
-            "dreamstime": {
-              "score": 80,
-              "reason": "Media dan blog musiman mencari foto Hitung Mundur Tahun Baru & Kembang Api dengan latar bersih dan subjek jelas."
-            }
-          },
-          "demandScore": 80,
-          "growthPercent": 15.7,
-          "competitionLevel": "Low",
-          "seasonalWindow": "29 Hari Menuju Puncak Buyer",
-          "daysUntilPeak": 29,
-          "productionPrompt": "Professional stock photo for New Year Countdown & Fireworks Celebration: New Year countdown fireworks over city skyline at midnight, champagne and celebration confetti. Copy Space composition, Studio Putih Minimalis style, shot on 50mm lens, natural lighting, sharp focus, high resolution, commercial photography, no text, no watermark",
-          "seoTitle": "Studio Putih Minimalis Photo for New Year Countdown & Fireworks Celebration",
-          "keywords": [
-            "new year countdown",
-            "fireworks",
-            "new years eve",
-            "celebration",
-            "midnight party",
-            "champagne",
-            "stock photo",
-            "high resolution photo",
-            "authentic photography",
-            "lifestyle",
-            "copy space",
-            "studio putih minimalis",
-            "editorial",
-            "festive",
-            "trending"
-          ],
-          "agentLogs": "Agen 01–05: Hitung Mundur Tahun Baru & Kembang Api · skor 80 · Low · 29 hari menuju puncak buyer."
-        },
-        {
-          "id": "i-20261202-04",
-          "title": "Kickoff Korporat & Laporan Tahunan — Ilustrasi Modern Flat 2.0 (Soft Gradient)",
-          "category": "Ilustrasi",
-          "formatType": "Isolated Background",
-          "visualStyle": "Modern Flat 2.0 (Soft Gradient)",
-          "platforms": {
-            "adobeStock": {
-              "score": 78,
-              "reason": "Brand mencari ilustrasi Kickoff Korporat & Laporan Tahunan yang fleksibel untuk materi kampanye dan media sosial."
-            },
-            "vecteezy": {
-              "score": 83,
-              "reason": "Desainer grafis memborong ilustrasi Kickoff Korporat & Laporan Tahunan untuk layout, poster, dan media sosial."
-            },
-            "dreamstime": {
-              "score": 80,
-              "reason": "Blog dan media editorial memakai ilustrasi Kickoff Korporat & Laporan Tahunan untuk artikel musiman."
-            }
-          },
-          "demandScore": 80,
-          "growthPercent": 7.9,
-          "competitionLevel": "Low",
-          "seasonalWindow": "34 Hari Menuju Puncak Buyer",
-          "daysUntilPeak": 34,
-          "productionPrompt": "Flat vector illustration for New Year Corporate Kickoff & Annual Report: modern corporate team celebrating new year goals, annual report documents, charts and confetti in a bright office. Isolated Background, Modern Flat 2.0 (Soft Gradient) style, clean vector paths, bold outlines, limited matte palette, isolated on transparent background, scalable, no text",
-          "seoTitle": "Modern Flat 2.0 (Soft Gradient) Illustration for New Year Corporate Kickoff & Annual Report",
-          "keywords": [
-            "corporate kickoff",
-            "annual report",
-            "new year business",
-            "office team",
-            "business goals",
-            "yearly planning",
-            "illustration",
-            "vector illustration",
-            "isolated illustration",
-            "flat design",
-            "graphic design",
-            "isolated background",
-            "modern flat 2.0",
-            "soft gradient",
-            "print design"
-          ],
-          "agentLogs": "Agen 01–05: Kickoff Korporat & Laporan Tahunan · skor 80 · Low · 34 hari menuju puncak buyer."
-        },
-        {
-          "id": "v-20261202-06",
-          "title": "Hitung Mundur Tahun Baru & Kembang Api — Video Animasi 2D Flat / Motion Graphic",
-          "category": "Video",
-          "formatType": "Animasi 2D Flat / Motion Graphic",
-          "visualStyle": "Animasi 2D Flat / Motion Graphic",
-          "videoMeta": {
-            "aspectRatio": "16:9 Horizontal",
-            "cameraMovement": "Pan",
-            "loopType": "Looping Mulus"
-          },
-          "platforms": {
-            "adobeStock": {
-              "score": 84,
-              "reason": "Agensi iklan memborong video 4K looping untuk kampanye Hitung Mundur Tahun Baru & Kembang Api — butuh copy space dan motion sinematik."
-            },
-            "vecteezy": {
-              "score": 79,
-              "reason": "Kreator konten memakai footage Hitung Mundur Tahun Baru & Kembang Api untuk template video dan proyek motion cepat."
-            },
-            "dreamstime": {
-              "score": 81,
-              "reason": "Media editorial memakai footage Hitung Mundur Tahun Baru & Kembang Api untuk liputan dan konten musiman."
-            }
-          },
-          "demandScore": 79,
-          "growthPercent": -3.5,
-          "competitionLevel": "Low",
-          "seasonalWindow": "29 Hari Menuju Puncak Buyer",
-          "daysUntilPeak": 29,
-          "productionPrompt": "Animasi 2D Flat / Motion Graphic stock video for New Year Countdown & Fireworks Celebration: New Year countdown fireworks over city skyline at midnight, champagne and celebration confetti. slow panning camera movement, 16:9 Horizontal aspect ratio, seamless loop, 4K ultra HD, smooth professional motion, vibrant commercial colours, high production value, no text, no watermark",
-          "seoTitle": "Animasi 2D Flat / Motion Graphic Video for New Year Countdown & Fireworks Celebration",
-          "keywords": [
-            "new year countdown",
-            "fireworks",
-            "new years eve",
-            "celebration",
-            "midnight party",
-            "champagne",
-            "4k video",
-            "looping video",
-            "cinematic footage",
-            "stock video",
-            "motion background",
-            "animasi 2d flat / motion graphic",
-            "premium",
-            "presentation",
-            "website"
-          ],
-          "agentLogs": "Agen 01–05: Hitung Mundur Tahun Baru & Kembang Api · skor 79 · Low · 29 hari menuju puncak buyer."
-        },
-        {
-          "id": "i-20261202-03",
-          "title": "Pembaruan Musim Semi & Ramah Lingkungan — Ilustrasi Bebas (Tanpa Gaya Khusus)",
-          "category": "Ilustrasi",
-          "formatType": "Ilustrasi Full Layar",
-          "visualStyle": "Bebas (Tanpa Gaya Khusus)",
-          "platforms": {
-            "adobeStock": {
-              "score": 77,
-              "reason": "Brand mencari ilustrasi Pembaruan Musim Semi & Ramah Lingkungan yang fleksibel untuk materi kampanye dan media sosial."
-            },
-            "vecteezy": {
-              "score": 84,
-              "reason": "Desainer grafis memborong ilustrasi Pembaruan Musim Semi & Ramah Lingkungan untuk layout, poster, dan media sosial."
-            },
-            "dreamstime": {
-              "score": 80,
-              "reason": "Blog dan media editorial memakai ilustrasi Pembaruan Musim Semi & Ramah Lingkungan untuk artikel musiman."
-            }
-          },
-          "demandScore": 79,
-          "growthPercent": 17,
-          "competitionLevel": "Low",
-          "seasonalWindow": "108 Hari Menuju Puncak Buyer",
-          "daysUntilPeak": 108,
-          "productionPrompt": "Flat vector illustration for Spring Renewal & Eco-Friendly: fresh green sprouts, hands planting a seedling, eco-friendly reusable products and spring blossoms. Ilustrasi Full Layar, Bebas (Tanpa Gaya Khusus) style, clean vector paths, bold outlines, limited matte palette, isolated on transparent background, scalable, no text",
-          "seoTitle": "Bebas (Tanpa Gaya Khusus) Illustration for Spring Renewal & Eco-Friendly",
-          "keywords": [
-            "spring renewal",
-            "eco friendly",
-            "sustainability",
-            "green living",
-            "planting",
-            "recycling",
-            "illustration",
-            "vector illustration",
-            "isolated illustration",
-            "flat design",
-            "graphic design",
-            "ilustrasi full layar",
-            "bebas",
-            "tanpa gaya khusus",
-            "poster"
-          ],
-          "agentLogs": "Agen 01–05: Pembaruan Musim Semi & Ramah Lingkungan · skor 79 · Low · 108 hari menuju puncak buyer."
-        },
-        {
-          "id": "f-20261202-08",
-          "title": "Hitung Mundur Tahun Baru & Kembang Api — Foto Blue Hour Twilight",
-          "category": "Foto",
-          "formatType": "Copy Space",
-          "visualStyle": "Blue Hour Twilight",
-          "platforms": {
-            "adobeStock": {
-              "score": 77,
-              "reason": "Agensi dan brand mencari foto autentik Hitung Mundur Tahun Baru & Kembang Api untuk materi iklan dan kampanye."
-            },
-            "vecteezy": {
-              "score": 76,
-              "reason": "Desainer grafis memakai foto Hitung Mundur Tahun Baru & Kembang Api sebagai elemen pendukung layout dan mockup."
-            },
-            "dreamstime": {
-              "score": 82,
-              "reason": "Media dan blog musiman mencari foto Hitung Mundur Tahun Baru & Kembang Api dengan latar bersih dan subjek jelas."
-            }
-          },
-          "demandScore": 78,
-          "growthPercent": 1.5,
-          "competitionLevel": "Low",
-          "seasonalWindow": "29 Hari Menuju Puncak Buyer",
-          "daysUntilPeak": 29,
-          "productionPrompt": "Professional stock photo for New Year Countdown & Fireworks Celebration: New Year countdown fireworks over city skyline at midnight, champagne and celebration confetti. Copy Space composition, Blue Hour Twilight style, shot on 50mm lens, natural lighting, sharp focus, high resolution, commercial photography, no text, no watermark",
-          "seoTitle": "Blue Hour Twilight Photo for New Year Countdown & Fireworks Celebration",
-          "keywords": [
-            "new year countdown",
-            "fireworks",
-            "new years eve",
-            "celebration",
-            "midnight party",
-            "champagne",
-            "stock photo",
-            "high resolution photo",
-            "authentic photography",
-            "lifestyle",
-            "copy space",
-            "blue hour twilight",
-            "background",
-            "premium",
-            "template"
-          ],
-          "agentLogs": "Agen 01–05: Hitung Mundur Tahun Baru & Kembang Api · skor 78 · Low · 29 hari menuju puncak buyer."
-        },
-        {
-          "id": "i-20261202-06",
-          "title": "Pembaruan Musim Semi & Ramah Lingkungan — Ilustrasi Bebas (Tanpa Gaya Khusus)",
-          "category": "Ilustrasi",
-          "formatType": "Isolated Background",
-          "visualStyle": "Bebas (Tanpa Gaya Khusus)",
-          "platforms": {
-            "adobeStock": {
-              "score": 76,
-              "reason": "Brand mencari ilustrasi Pembaruan Musim Semi & Ramah Lingkungan yang fleksibel untuk materi kampanye dan media sosial."
-            },
-            "vecteezy": {
-              "score": 78,
-              "reason": "Desainer grafis memborong ilustrasi Pembaruan Musim Semi & Ramah Lingkungan untuk layout, poster, dan media sosial."
-            },
-            "dreamstime": {
-              "score": 81,
-              "reason": "Blog dan media editorial memakai ilustrasi Pembaruan Musim Semi & Ramah Lingkungan untuk artikel musiman."
-            }
-          },
-          "demandScore": 78,
-          "growthPercent": 15.5,
-          "competitionLevel": "Low",
-          "seasonalWindow": "108 Hari Menuju Puncak Buyer",
-          "daysUntilPeak": 108,
-          "productionPrompt": "Flat vector illustration for Spring Renewal & Eco-Friendly: fresh green sprouts, hands planting a seedling, eco-friendly reusable products and spring blossoms. Isolated Background, Bebas (Tanpa Gaya Khusus) style, clean vector paths, bold outlines, limited matte palette, isolated on transparent background, scalable, no text",
-          "seoTitle": "Bebas (Tanpa Gaya Khusus) Illustration for Spring Renewal & Eco-Friendly",
-          "keywords": [
-            "spring renewal",
-            "eco friendly",
-            "sustainability",
-            "green living",
-            "planting",
-            "recycling",
-            "illustration",
-            "vector illustration",
-            "isolated illustration",
-            "flat design",
-            "graphic design",
-            "isolated background",
-            "bebas",
-            "tanpa gaya khusus",
-            "presentation"
-          ],
-          "agentLogs": "Agen 01–05: Pembaruan Musim Semi & Ramah Lingkungan · skor 78 · Low · 108 hari menuju puncak buyer."
-        },
-        {
-          "id": "v-20261202-04",
-          "title": "Wisata Musim Dingin & Olahraga Salju — Video Tutorial Langkah-demi-Langkah",
-          "category": "Video",
-          "formatType": "Tutorial Langkah-demi-Langkah",
-          "visualStyle": "Tutorial Langkah-demi-Langkah",
-          "videoMeta": {
-            "aspectRatio": "9:16 Vertikal",
-            "cameraMovement": "Zoom in",
-            "loopType": "Klip Biasa"
-          },
-          "platforms": {
-            "adobeStock": {
-              "score": 78,
-              "reason": "Agensi iklan memborong video 4K looping untuk kampanye Wisata Musim Dingin & Olahraga Salju — butuh copy space dan motion sinematik."
-            },
-            "vecteezy": {
-              "score": 69,
-              "reason": "Kreator konten memakai footage Wisata Musim Dingin & Olahraga Salju untuk template video dan proyek motion cepat."
-            },
-            "dreamstime": {
-              "score": 70,
-              "reason": "Media editorial memakai footage Wisata Musim Dingin & Olahraga Salju untuk liputan dan konten musiman."
-            }
-          },
-          "demandScore": 73,
-          "growthPercent": 8.9,
-          "competitionLevel": "Low",
-          "seasonalWindow": "18 Hari Menuju Puncak Buyer",
-          "daysUntilPeak": 18,
-          "productionPrompt": "Tutorial Langkah-demi-Langkah stock video for Winter Travel & Snow Sports: skier on snowy mountain slopes, winter travel with snow-covered village and hot cocoa. slow zoom in camera movement, 9:16 Vertikal aspect ratio, standard clip, 4K ultra HD, smooth professional motion, vibrant commercial colours, high production value, no text, no watermark",
-          "seoTitle": "Tutorial Langkah-demi-Langkah Video for Winter Travel & Snow Sports",
-          "keywords": [
-            "winter travel",
-            "snow sports",
-            "skiing",
-            "snowboarding",
-            "snow mountain",
-            "winter holiday",
-            "4k video",
-            "looping video",
-            "cinematic footage",
-            "stock video",
-            "motion background",
-            "tutorial langkah-demi-langkah",
-            "best seller",
-            "website",
-            "print design"
-          ],
-          "agentLogs": "Agen 01–05: Wisata Musim Dingin & Olahraga Salju · skor 73 · Low · 18 hari menuju puncak buyer."
-        },
-        {
-          "id": "v-20261202-03",
-          "title": "Wisata Musim Dingin & Olahraga Salju — Video Olahraga & Fitness",
-          "category": "Video",
-          "formatType": "Olahraga & Fitness",
-          "visualStyle": "Minimalist",
-          "videoMeta": {
-            "aspectRatio": "9:16 Vertikal",
-            "cameraMovement": "Orbit",
-            "loopType": "Klip Biasa"
-          },
-          "platforms": {
-            "adobeStock": {
-              "score": 69,
-              "reason": "Agensi iklan memborong video 4K looping untuk kampanye Wisata Musim Dingin & Olahraga Salju — butuh copy space dan motion sinematik."
-            },
-            "vecteezy": {
-              "score": 70,
-              "reason": "Kreator konten memakai footage Wisata Musim Dingin & Olahraga Salju untuk template video dan proyek motion cepat."
-            },
-            "dreamstime": {
-              "score": 68,
-              "reason": "Media editorial memakai footage Wisata Musim Dingin & Olahraga Salju untuk liputan dan konten musiman."
-            }
-          },
-          "demandScore": 69,
-          "growthPercent": 13,
-          "competitionLevel": "Low",
-          "seasonalWindow": "18 Hari Menuju Puncak Buyer",
-          "daysUntilPeak": 18,
-          "productionPrompt": "Olahraga & Fitness stock video for Winter Travel & Snow Sports: skier on snowy mountain slopes, winter travel with snow-covered village and hot cocoa. smooth orbiting camera movement, 9:16 Vertikal aspect ratio, standard clip, 4K ultra HD, smooth professional motion, vibrant commercial colours, high production value, no text, no watermark",
-          "seoTitle": "Olahraga & Fitness Video for Winter Travel & Snow Sports",
-          "keywords": [
-            "winter travel",
-            "snow sports",
-            "skiing",
-            "snowboarding",
-            "snow mountain",
-            "winter holiday",
-            "4k video",
-            "looping video",
-            "cinematic footage",
-            "stock video",
-            "motion background",
-            "olahraga & fitness",
-            "minimalist",
-            "social media",
-            "website"
-          ],
-          "agentLogs": "Agen 01–05: Wisata Musim Dingin & Olahraga Salju · skor 69 · Low · 18 hari menuju puncak buyer."
-        },
-        {
-          "id": "x-20261202-04",
-          "title": "Kickoff Strategi Q1 & Produktivitas — Vektor Flat Vector",
-          "category": "Vector",
-          "formatType": "Flat Vector",
-          "visualStyle": "Isometrik Data & Cloud",
-          "platforms": {
-            "adobeStock": {
-              "score": 67,
-              "reason": "Desainer agensi butuh vektor Kickoff Strategi Q1 & Produktivitas yang mudah diedit untuk materi komersial."
-            },
-            "vecteezy": {
-              "score": 71,
-              "reason": "Desainer grafis memborong Flat Vector Kickoff Strategi Q1 & Produktivitas — format siap pakai untuk layout, branding, dan template."
-            },
-            "dreamstime": {
-              "score": 69,
-              "reason": "Media dan blog memakai vektor Kickoff Strategi Q1 & Produktivitas untuk ilustrasi artikel dan infografis."
-            }
-          },
-          "demandScore": 68,
-          "growthPercent": 16.2,
-          "competitionLevel": "Low",
-          "seasonalWindow": "13 Hari Menuju Puncak Buyer",
-          "daysUntilPeak": 13,
-          "productionPrompt": "Clean vector graphic for Q1 Strategy Kickoff & Productivity: business team planning Q1 strategy on whiteboard, productivity workspace with planner and laptop. Flat Vector, Isometrik Data & Cloud style, smooth bezier curves, editable vector paths, isolated on transparent background, print-ready, no text",
-          "seoTitle": "Flat Vector Vector for Q1 Strategy Kickoff & Productivity",
-          "keywords": [
-            "q1 strategy",
-            "productivity",
-            "business planning",
-            "kickoff meeting",
-            "goals",
-            "workspace",
-            "vector graphic",
-            "flat vector",
-            "scalable vector",
-            "printable",
-            "icon set",
-            "isometrik data & cloud",
-            "social media",
-            "editorial",
-            "commercial use"
-          ],
-          "agentLogs": "Agen 01–05: Kickoff Strategi Q1 & Produktivitas · skor 68 · Low · 13 hari menuju puncak buyer."
-        },
-        {
-          "id": "v-20261202-01",
-          "title": "Kickoff Strategi Q1 & Produktivitas — Video Stop Motion",
-          "category": "Video",
-          "formatType": "Stop Motion",
-          "visualStyle": "Stop Motion",
-          "videoMeta": {
-            "aspectRatio": "9:16 Vertikal",
-            "cameraMovement": "Orbit",
-            "loopType": "Klip Biasa"
-          },
-          "platforms": {
-            "adobeStock": {
-              "score": 70,
-              "reason": "Agensi iklan memborong video 4K looping untuk kampanye Kickoff Strategi Q1 & Produktivitas — butuh copy space dan motion sinematik."
-            },
-            "vecteezy": {
-              "score": 63,
-              "reason": "Kreator konten memakai footage Kickoff Strategi Q1 & Produktivitas untuk template video dan proyek motion cepat."
-            },
-            "dreamstime": {
-              "score": 65,
-              "reason": "Media editorial memakai footage Kickoff Strategi Q1 & Produktivitas untuk liputan dan konten musiman."
-            }
-          },
-          "demandScore": 67,
-          "growthPercent": 15.7,
-          "competitionLevel": "Low",
-          "seasonalWindow": "13 Hari Menuju Puncak Buyer",
-          "daysUntilPeak": 13,
-          "productionPrompt": "Stop Motion stock video for Q1 Strategy Kickoff & Productivity: business team planning Q1 strategy on whiteboard, productivity workspace with planner and laptop. smooth orbiting camera movement, 9:16 Vertikal aspect ratio, standard clip, 4K ultra HD, smooth professional motion, vibrant commercial colours, high production value, no text, no watermark",
-          "seoTitle": "Stop Motion Video for Q1 Strategy Kickoff & Productivity",
-          "keywords": [
-            "q1 strategy",
-            "productivity",
-            "business planning",
-            "kickoff meeting",
-            "goals",
-            "workspace",
-            "4k video",
-            "looping video",
-            "cinematic footage",
-            "stock video",
-            "motion background",
-            "stop motion",
-            "advertising",
-            "website",
-            "banner"
-          ],
-          "agentLogs": "Agen 01–05: Kickoff Strategi Q1 & Produktivitas · skor 67 · Low · 13 hari menuju puncak buyer."
         }
       ]
     }
